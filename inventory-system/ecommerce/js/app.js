@@ -664,13 +664,6 @@ function showToast(message, type = 'error') {
     }, 4000);
 }
     
-    document.body.appendChild(toast);
-    
-    // Remove toast after 5 seconds
-    setTimeout(() => {
-        toast.remove();
-    }, 5000);
-}
 
 // Local storage functions
 function saveCartToStorage() {
