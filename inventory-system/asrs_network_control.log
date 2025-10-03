@@ -1,0 +1,1807 @@
+2025-09-18 14:15:07,550 - INFO - Attempting to connect to PLC...
+2025-09-18 14:15:07,550 - INFO - opening connection
+2025-09-18 14:15:07,554 - INFO - Thread started
+2025-09-18 14:15:07,558 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:15:07,558 - INFO - open_secure_channel
+2025-09-18 14:15:07,562 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785743024)
+2025-09-18 14:15:07,562 - INFO - create_session
+2025-09-18 14:15:07,566 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785743024)
+2025-09-18 14:15:07,568 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:15:07,569 - INFO - close_secure_channel
+2025-09-18 14:15:07,569 - INFO - Request to close socket received
+2025-09-18 14:15:07,569 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:15:07,569 - INFO - Socket has closed connection
+2025-09-18 14:15:07,569 - INFO - Cancelling request 3
+2025-09-18 14:15:07,569 - INFO - Thread ended
+2025-09-18 14:15:07,569 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:15:07,579 - INFO - Retrying in 5 seconds...
+2025-09-18 14:15:12,579 - INFO - close_session
+2025-09-18 14:15:12,580 - INFO - close_secure_channel
+2025-09-18 14:15:12,581 - INFO - Request to close socket received
+2025-09-18 14:15:12,582 - INFO - opening connection
+2025-09-18 14:15:12,602 - INFO - Thread started
+2025-09-18 14:15:12,606 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:15:12,606 - INFO - open_secure_channel
+2025-09-18 14:15:12,610 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785743025)
+2025-09-18 14:15:12,610 - INFO - create_session
+2025-09-18 14:15:12,614 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785743025)
+2025-09-18 14:15:12,615 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:15:12,616 - INFO - close_secure_channel
+2025-09-18 14:15:12,617 - INFO - Request to close socket received
+2025-09-18 14:15:12,617 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:15:12,618 - INFO - Socket has closed connection
+2025-09-18 14:15:12,619 - INFO - Cancelling request 3
+2025-09-18 14:15:12,619 - INFO - Thread ended
+2025-09-18 14:15:12,621 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:15:12,648 - INFO - Retrying in 5 seconds...
+2025-09-18 14:15:17,649 - INFO - close_session
+2025-09-18 14:15:17,649 - INFO - close_secure_channel
+2025-09-18 14:15:17,650 - INFO - Request to close socket received
+2025-09-18 14:15:17,650 - INFO - opening connection
+2025-09-18 14:15:17,675 - INFO - Thread started
+2025-09-18 14:15:17,678 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:15:17,678 - INFO - open_secure_channel
+2025-09-18 14:15:17,682 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785743026)
+2025-09-18 14:15:17,682 - INFO - create_session
+2025-09-18 14:15:17,686 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785743026)
+2025-09-18 14:15:17,686 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:15:17,686 - INFO - close_secure_channel
+2025-09-18 14:15:17,686 - INFO - Request to close socket received
+2025-09-18 14:15:17,686 - INFO - Socket has closed connection
+2025-09-18 14:15:17,687 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:15:17,687 - INFO - Cancelling request 3
+2025-09-18 14:15:17,687 - INFO - Thread ended
+2025-09-18 14:15:17,687 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:15:17,691 - ERROR - All PLC connection attempts failed
+2025-09-18 14:15:17,692 - ERROR - Failed to connect to PLC after multiple attempts. Exiting...
+2025-09-18 14:15:17,692 - INFO - Shutting down AS/RS Controller...
+2025-09-18 14:17:18,611 - INFO - Attempting to connect to PLC...
+2025-09-18 14:17:18,611 - INFO - opening connection
+2025-09-18 14:17:18,615 - INFO - Thread started
+2025-09-18 14:17:18,618 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:17:18,618 - INFO - open_secure_channel
+2025-09-18 14:17:18,621 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785743027)
+2025-09-18 14:17:18,622 - INFO - create_session
+2025-09-18 14:17:18,626 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785743027)
+2025-09-18 14:17:18,626 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:17:18,626 - INFO - close_secure_channel
+2025-09-18 14:17:18,627 - INFO - Request to close socket received
+2025-09-18 14:17:18,627 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:17:18,627 - INFO - Socket has closed connection
+2025-09-18 14:17:18,627 - INFO - Cancelling request 3
+2025-09-18 14:17:18,627 - INFO - Thread ended
+2025-09-18 14:17:18,627 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:17:18,632 - INFO - Retrying in 5 seconds...
+2025-09-18 14:17:23,633 - INFO - close_session
+2025-09-18 14:17:23,634 - INFO - close_secure_channel
+2025-09-18 14:17:23,635 - INFO - Request to close socket received
+2025-09-18 14:17:23,636 - INFO - opening connection
+2025-09-18 14:17:23,657 - INFO - Thread started
+2025-09-18 14:17:23,659 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:17:23,660 - INFO - open_secure_channel
+2025-09-18 14:17:23,664 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785743028)
+2025-09-18 14:17:23,665 - INFO - create_session
+2025-09-18 14:17:23,668 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785743028)
+2025-09-18 14:17:23,668 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:17:23,669 - INFO - close_secure_channel
+2025-09-18 14:17:23,669 - INFO - Request to close socket received
+2025-09-18 14:17:23,669 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:17:23,669 - INFO - Socket has closed connection
+2025-09-18 14:17:23,669 - INFO - Cancelling request 3
+2025-09-18 14:17:23,669 - INFO - Thread ended
+2025-09-18 14:17:23,670 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:17:23,673 - INFO - Retrying in 5 seconds...
+2025-09-18 14:17:28,674 - INFO - close_session
+2025-09-18 14:17:28,674 - INFO - close_secure_channel
+2025-09-18 14:17:28,675 - INFO - Request to close socket received
+2025-09-18 14:17:28,675 - INFO - opening connection
+2025-09-18 14:17:28,678 - INFO - Thread started
+2025-09-18 14:17:28,681 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:17:28,682 - INFO - open_secure_channel
+2025-09-18 14:17:28,685 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785743029)
+2025-09-18 14:17:28,686 - INFO - create_session
+2025-09-18 14:17:28,690 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785743029)
+2025-09-18 14:17:28,690 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:17:28,691 - INFO - close_secure_channel
+2025-09-18 14:17:28,691 - INFO - Request to close socket received
+2025-09-18 14:17:28,691 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:17:28,691 - INFO - Socket has closed connection
+2025-09-18 14:17:28,691 - INFO - Cancelling request 3
+2025-09-18 14:17:28,692 - INFO - Thread ended
+2025-09-18 14:17:28,692 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:17:28,696 - ERROR - All PLC connection attempts failed
+2025-09-18 14:17:28,696 - ERROR - Failed to connect to PLC after multiple attempts. Exiting...
+2025-09-18 14:17:28,697 - INFO - Shutting down AS/RS Controller...
+2025-09-18 14:23:05,736 - INFO - Attempting to connect to PLC...
+2025-09-18 14:23:05,736 - ERROR - [ERROR] PLC connection attempt 1 failed: Wrong format: `None`, expected at least 4 comma-separated values
+2025-09-18 14:23:05,737 - INFO - Retrying in 5 seconds...
+2025-09-18 14:23:10,737 - INFO - close_session
+2025-09-18 14:23:10,738 - ERROR - [ERROR] PLC connection attempt 2 failed: Wrong format: `None`, expected at least 4 comma-separated values
+2025-09-18 14:23:10,738 - INFO - Retrying in 5 seconds...
+2025-09-18 14:23:15,739 - INFO - close_session
+2025-09-18 14:23:15,740 - ERROR - [ERROR] PLC connection attempt 3 failed: Wrong format: `None`, expected at least 4 comma-separated values
+2025-09-18 14:23:15,741 - ERROR - All PLC connection attempts failed
+2025-09-18 14:23:15,741 - WARNING - [WARNING] PLC connection failed - running in OFFLINE MODE
+2025-09-18 14:23:15,741 - WARNING - Network server will accept commands but cannot execute PLC operations
+2025-09-18 14:23:15,741 - INFO - Session timeout: 3600 seconds
+2025-09-18 14:23:15,742 - INFO - Max concurrent sessions: 50
+2025-09-18 14:23:15,742 - INFO - Cleanup interval: 300 seconds
+2025-09-18 14:23:15,743 - INFO - [SUCCESS] Network server thread started
+2025-09-18 14:23:15,743 - INFO - Created new session dbf8862e-2419-45b1-8bea-017c8409fd54 for client ('localhost', 'interactive')
+2025-09-18 14:23:15,748 - INFO - [NETWORK] AS/RS Network Server listening on port 8888
+2025-09-18 14:23:15,748 - INFO - Enhanced session management enabled
+2025-09-18 14:23:15,749 - INFO - Waiting for commands from inventory system...
+2025-09-18 14:23:15,749 - INFO - --------------------------------------------------
+2025-09-18 14:24:15,751 - INFO - [STATS] Active sessions: 1
+2025-09-18 14:25:15,752 - INFO - [STATS] Active sessions: 1
+2025-09-18 14:26:15,753 - INFO - [STATS] Active sessions: 1
+2025-09-18 14:27:15,755 - INFO - [STATS] Active sessions: 1
+2025-09-18 14:27:48,493 - INFO - Removed session dbf8862e-2419-45b1-8bea-017c8409fd54
+2025-09-18 14:27:48,494 - INFO - Shutting down AS/RS Controller...
+2025-09-18 14:27:48,995 - INFO - [SUCCESS] AS/RS Controller shutdown complete
+2025-09-18 14:27:51,826 - INFO - Attempting to connect to PLC...
+2025-09-18 14:27:51,827 - ERROR - [ERROR] PLC connection attempt 1 failed: Wrong format: `None`, expected at least 4 comma-separated values
+2025-09-18 14:27:51,827 - INFO - Retrying in 5 seconds...
+2025-09-18 14:27:56,827 - INFO - close_session
+2025-09-18 14:27:56,828 - ERROR - [ERROR] PLC connection attempt 2 failed: Wrong format: `None`, expected at least 4 comma-separated values
+2025-09-18 14:27:56,829 - INFO - Retrying in 5 seconds...
+2025-09-18 14:28:01,829 - INFO - close_session
+2025-09-18 14:28:01,830 - ERROR - [ERROR] PLC connection attempt 3 failed: Wrong format: `None`, expected at least 4 comma-separated values
+2025-09-18 14:28:01,831 - ERROR - All PLC connection attempts failed
+2025-09-18 14:28:01,832 - WARNING - [WARNING] PLC connection failed - running in OFFLINE MODE
+2025-09-18 14:28:01,832 - WARNING - Network server will accept commands but cannot execute PLC operations
+2025-09-18 14:28:01,833 - INFO - Session timeout: 3600 seconds
+2025-09-18 14:28:01,833 - INFO - Max concurrent sessions: 50
+2025-09-18 14:28:01,834 - INFO - Cleanup interval: 300 seconds
+2025-09-18 14:28:01,835 - INFO - [SUCCESS] Network server thread started
+2025-09-18 14:28:01,838 - INFO - Created new session 4a4168b8-ef4d-4412-9749-9d157c763eac for client ('localhost', 'interactive')
+2025-09-18 14:28:01,841 - INFO - [NETWORK] AS/RS Network Server listening on port 8888
+2025-09-18 14:28:01,841 - INFO - Enhanced session management enabled
+2025-09-18 14:28:01,841 - INFO - Waiting for commands from inventory system...
+2025-09-18 14:28:01,841 - INFO - --------------------------------------------------
+2025-09-18 14:28:44,260 - INFO - 📨 Received data from ('127.0.0.1', 60989): {"command":"B7"}
+2025-09-18 14:28:44,260 - INFO - Created new session 6de9e336-844d-41ee-88da-8928e43f66f4 for client ('127.0.0.1', 60989)
+2025-09-18 14:28:44,260 - WARNING - [OFFLINE] Retrieve operation simulated at location B7 (command: B7) - PLC not connected
+2025-09-18 14:29:01,842 - INFO - [STATS] Active sessions: 2
+2025-09-18 14:29:01,843 - INFO - [STATS] Total commands: 1, Success rate: 0.0%
+2025-09-18 14:30:01,844 - INFO - [STATS] Active sessions: 2
+2025-09-18 14:30:01,844 - INFO - [STATS] Total commands: 1, Success rate: 0.0%
+2025-09-18 14:31:01,845 - INFO - [STATS] Active sessions: 2
+2025-09-18 14:31:01,846 - INFO - [STATS] Total commands: 1, Success rate: 0.0%
+2025-09-18 14:32:01,847 - INFO - [STATS] Active sessions: 2
+2025-09-18 14:32:01,847 - INFO - [STATS] Total commands: 1, Success rate: 0.0%
+2025-09-18 14:32:08,189 - INFO - Removed session 4a4168b8-ef4d-4412-9749-9d157c763eac
+2025-09-18 14:32:08,190 - INFO - Shutting down AS/RS Controller...
+2025-09-18 14:32:08,190 - INFO - Cleaning up 1 active sessions
+2025-09-18 14:32:08,692 - INFO - [SUCCESS] AS/RS Controller shutdown complete
+2025-09-18 14:32:14,378 - INFO - Attempting to connect to PLC...
+2025-09-18 14:32:14,378 - INFO - opening connection
+2025-09-18 14:32:14,382 - INFO - Thread started
+2025-09-18 14:32:14,385 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:32:14,385 - INFO - open_secure_channel
+2025-09-18 14:32:14,388 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:32:14,389 - INFO - create_session
+2025-09-18 14:32:14,395 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785393010)
+2025-09-18 14:32:14,398 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-18 14:32:14,399 - INFO - activate_session
+2025-09-18 14:32:14,406 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785393010)
+2025-09-18 14:32:14,407 - INFO - [SUCCESS] Connected to PLC at opc.tcp://10.10.14.104:4840
+2025-09-18 14:32:14,407 - INFO - [SUCCESS] ASRS Controller initialized successfully
+2025-09-18 14:32:14,407 - INFO - Session timeout: 3600 seconds
+2025-09-18 14:32:14,407 - INFO - Max concurrent sessions: 50
+2025-09-18 14:32:14,407 - INFO - Cleanup interval: 600 seconds
+2025-09-18 14:32:14,407 - INFO - [SUCCESS] Network server thread started
+2025-09-18 14:32:14,408 - INFO - Created new session 9f24823f-5117-4d2f-980b-6d2968cbc432 for client ('localhost', 'interactive')
+2025-09-18 14:32:14,411 - INFO - [NETWORK] AS/RS Network Server listening on port 8888
+2025-09-18 14:32:14,411 - INFO - Enhanced session management enabled
+2025-09-18 14:32:14,411 - INFO - Waiting for commands from inventory system...
+2025-09-18 14:32:14,412 - INFO - --------------------------------------------------
+2025-09-18 14:32:44,413 - INFO - [SYSTEM] Session monitoring started
+2025-09-18 14:32:44,916 - INFO - [RECEIVED] Data from ('127.0.0.1', 61098): {"command":"D6"}
+2025-09-18 14:32:44,917 - INFO - Created new session c01c36a2-de87-43ae-9254-2a1e7521d211 for client ('127.0.0.1', 61098)
+2025-09-18 14:32:44,917 - INFO - read
+2025-09-18 14:32:44,923 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785393010)
+2025-09-18 14:32:45,023 - INFO - read
+2025-09-18 14:32:45,032 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785393010)
+2025-09-18 14:32:45,033 - INFO - [SUCCESS] Retrieve operation executed at location D6 (command: D6) in 0.116s
+2025-09-18 14:32:56,411 - INFO - open_secure_channel
+2025-09-18 14:32:56,416 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:32:56,417 - INFO - read
+2025-09-18 14:32:56,421 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:33:38,429 - INFO - open_secure_channel
+2025-09-18 14:33:38,433 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:33:38,435 - INFO - read
+2025-09-18 14:33:38,440 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:34:20,450 - INFO - open_secure_channel
+2025-09-18 14:34:20,454 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:34:20,455 - INFO - read
+2025-09-18 14:34:20,460 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:35:02,466 - INFO - open_secure_channel
+2025-09-18 14:35:02,470 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:35:02,472 - INFO - read
+2025-09-18 14:35:02,476 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:35:44,480 - INFO - open_secure_channel
+2025-09-18 14:35:44,483 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:35:44,485 - INFO - read
+2025-09-18 14:35:44,489 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:36:26,492 - INFO - open_secure_channel
+2025-09-18 14:36:26,496 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:36:26,497 - INFO - read
+2025-09-18 14:36:26,503 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:37:08,508 - INFO - open_secure_channel
+2025-09-18 14:37:08,512 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:37:08,513 - INFO - read
+2025-09-18 14:37:08,517 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:37:44,414 - INFO - [STATS] Active sessions: 2
+2025-09-18 14:37:44,415 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-09-18 14:37:50,526 - INFO - open_secure_channel
+2025-09-18 14:37:50,531 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:37:50,532 - INFO - read
+2025-09-18 14:37:50,535 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:38:32,547 - INFO - open_secure_channel
+2025-09-18 14:38:32,551 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:38:32,552 - INFO - read
+2025-09-18 14:38:32,556 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:39:14,568 - INFO - open_secure_channel
+2025-09-18 14:39:14,572 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393010)
+2025-09-18 14:39:14,573 - INFO - read
+2025-09-18 14:39:14,576 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393010)
+2025-09-18 14:39:26,722 - INFO - Removed session 9f24823f-5117-4d2f-980b-6d2968cbc432
+2025-09-18 14:39:26,723 - INFO - Shutting down AS/RS Controller...
+2025-09-18 14:39:26,723 - INFO - Cleaning up 1 active sessions
+2025-09-18 14:39:26,724 - INFO - close_session
+2025-09-18 14:39:26,730 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393010)
+2025-09-18 14:39:26,731 - INFO - close_secure_channel
+2025-09-18 14:39:26,731 - INFO - Request to close socket received
+2025-09-18 14:39:26,732 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:39:26,732 - INFO - Socket has closed connection
+2025-09-18 14:39:26,733 - INFO - Cancelling request 27
+2025-09-18 14:39:26,734 - INFO - Thread ended
+2025-09-18 14:39:26,734 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:39:26,735 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-18 14:39:27,236 - INFO - [SUCCESS] AS/RS Controller shutdown complete
+2025-09-18 14:39:37,932 - INFO - opening connection
+2025-09-18 14:39:37,936 - INFO - Thread started
+2025-09-18 14:39:37,939 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:39:37,939 - INFO - open_secure_channel
+2025-09-18 14:39:37,942 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393012)
+2025-09-18 14:39:37,942 - INFO - create_session
+2025-09-18 14:39:37,948 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785393012)
+2025-09-18 14:39:37,951 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-18 14:39:37,951 - INFO - activate_session
+2025-09-18 14:39:37,959 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785393012)
+2025-09-18 14:39:37,959 - INFO - Created new session e3994582-80b7-4ace-ba4e-7606dba1c26b for client ('localhost', 'interactive')
+2025-09-18 14:40:06,994 - INFO - [RECEIVED] Data from ('127.0.0.1', 61271): {"command":"D7"}
+2025-09-18 14:40:06,994 - INFO - Created new session 599564a4-9341-4b53-b78f-1919e32e0b5b for client ('127.0.0.1', 61271)
+2025-09-18 14:40:06,994 - INFO - read
+2025-09-18 14:40:07,000 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785393012)
+2025-09-18 14:40:07,102 - INFO - read
+2025-09-18 14:40:07,109 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785393012)
+2025-09-18 14:40:19,953 - INFO - open_secure_channel
+2025-09-18 14:40:19,956 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393012)
+2025-09-18 14:40:19,957 - INFO - read
+2025-09-18 14:40:19,960 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393012)
+2025-09-18 14:41:01,970 - INFO - open_secure_channel
+2025-09-18 14:41:01,973 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393012)
+2025-09-18 14:41:01,974 - INFO - read
+2025-09-18 14:41:01,978 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393012)
+2025-09-18 14:41:09,107 - INFO - Removed session e3994582-80b7-4ace-ba4e-7606dba1c26b
+2025-09-18 14:41:09,108 - INFO - close_session
+2025-09-18 14:41:09,113 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393012)
+2025-09-18 14:41:09,114 - INFO - close_secure_channel
+2025-09-18 14:41:09,114 - INFO - Request to close socket received
+2025-09-18 14:41:09,115 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:41:09,115 - INFO - Socket has closed connection
+2025-09-18 14:41:09,115 - INFO - Cancelling request 11
+2025-09-18 14:41:09,115 - INFO - Thread ended
+2025-09-18 14:41:09,116 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:41:09,116 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-18 14:45:01,987 - INFO - opening connection
+2025-09-18 14:45:01,991 - INFO - Thread started
+2025-09-18 14:45:01,994 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:45:01,994 - INFO - open_secure_channel
+2025-09-18 14:45:01,998 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:45:01,999 - INFO - create_session
+2025-09-18 14:45:02,005 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785393013)
+2025-09-18 14:45:02,008 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-18 14:45:02,008 - INFO - activate_session
+2025-09-18 14:45:02,017 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785393013)
+2025-09-18 14:45:02,018 - INFO - Created new session 983e6596-b0a5-44ed-98f1-e9728718053a for client ('localhost', 'interactive')
+2025-09-18 14:45:20,905 - INFO - [RECEIVED] Data from ('127.0.0.1', 61365): {"command":"C3"}
+2025-09-18 14:45:20,905 - INFO - Created new session 1e5e82e7-0a20-4ccb-89c9-c9703bff45e4 for client ('127.0.0.1', 61365)
+2025-09-18 14:45:20,906 - INFO - read
+2025-09-18 14:45:20,910 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785393013)
+2025-09-18 14:45:21,011 - INFO - read
+2025-09-18 14:45:21,016 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785393013)
+2025-09-18 14:45:44,009 - INFO - open_secure_channel
+2025-09-18 14:45:44,013 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:45:44,014 - INFO - read
+2025-09-18 14:45:44,019 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:46:26,033 - INFO - open_secure_channel
+2025-09-18 14:46:26,038 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:46:26,038 - INFO - read
+2025-09-18 14:46:26,044 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:47:08,049 - INFO - open_secure_channel
+2025-09-18 14:47:08,053 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:47:08,054 - INFO - read
+2025-09-18 14:47:08,059 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:47:50,071 - INFO - open_secure_channel
+2025-09-18 14:47:50,074 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:47:50,075 - INFO - read
+2025-09-18 14:47:50,079 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:48:32,084 - INFO - open_secure_channel
+2025-09-18 14:48:32,088 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:48:32,088 - INFO - read
+2025-09-18 14:48:32,092 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:49:14,095 - INFO - open_secure_channel
+2025-09-18 14:49:14,100 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:49:14,101 - INFO - read
+2025-09-18 14:49:14,104 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:49:56,118 - INFO - open_secure_channel
+2025-09-18 14:49:56,122 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:49:56,123 - INFO - read
+2025-09-18 14:49:56,127 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:50:32,022 - INFO - [STATS] Active sessions: 2
+2025-09-18 14:50:32,022 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-09-18 14:50:38,127 - INFO - open_secure_channel
+2025-09-18 14:50:38,131 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:50:38,132 - INFO - read
+2025-09-18 14:50:38,136 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:51:20,141 - INFO - open_secure_channel
+2025-09-18 14:51:20,143 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:51:20,144 - INFO - read
+2025-09-18 14:51:20,148 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:52:02,158 - INFO - open_secure_channel
+2025-09-18 14:52:02,162 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:52:02,163 - INFO - read
+2025-09-18 14:52:02,166 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:52:44,171 - INFO - open_secure_channel
+2025-09-18 14:52:44,174 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393013)
+2025-09-18 14:52:44,175 - INFO - read
+2025-09-18 14:52:44,179 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393013)
+2025-09-18 14:53:19,104 - INFO - Removed session 983e6596-b0a5-44ed-98f1-e9728718053a
+2025-09-18 14:53:19,104 - INFO - close_session
+2025-09-18 14:53:19,109 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393013)
+2025-09-18 14:53:19,109 - INFO - close_secure_channel
+2025-09-18 14:53:19,109 - INFO - Request to close socket received
+2025-09-18 14:53:19,109 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:53:19,109 - INFO - Socket has closed connection
+2025-09-18 14:53:19,109 - INFO - Cancelling request 29
+2025-09-18 14:53:19,109 - INFO - Thread ended
+2025-09-18 14:53:19,109 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:53:19,109 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-18 14:54:22,335 - INFO - opening connection
+2025-09-18 14:54:22,339 - INFO - Thread started
+2025-09-18 14:54:22,342 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:54:22,343 - INFO - open_secure_channel
+2025-09-18 14:54:22,346 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393016)
+2025-09-18 14:54:22,346 - INFO - create_session
+2025-09-18 14:54:22,352 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785393016)
+2025-09-18 14:54:22,354 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-18 14:54:22,355 - INFO - activate_session
+2025-09-18 14:54:22,362 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785393016)
+2025-09-18 14:54:22,363 - INFO - Created new session 700bb27c-b781-41cc-9c9a-8ad16e957c66 for client ('localhost', 'interactive')
+2025-09-18 14:54:44,683 - INFO - [RECEIVED] Data from ('127.0.0.1', 61519): {"command":"C6"}
+2025-09-18 14:54:44,683 - INFO - Created new session 5eba98eb-a325-4667-a6b3-6250b65e9a6a for client ('127.0.0.1', 61519)
+2025-09-18 14:54:44,683 - INFO - read
+2025-09-18 14:54:44,690 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785393016)
+2025-09-18 14:54:44,790 - INFO - read
+2025-09-18 14:54:44,796 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785393016)
+2025-09-18 14:55:04,360 - INFO - open_secure_channel
+2025-09-18 14:55:04,364 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393016)
+2025-09-18 14:55:04,365 - INFO - read
+2025-09-18 14:55:04,369 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785393016)
+2025-09-18 14:56:49,641 - INFO - opening connection
+2025-09-18 14:56:49,645 - INFO - Thread started
+2025-09-18 14:56:49,648 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:56:49,649 - INFO - open_secure_channel
+2025-09-18 14:56:49,652 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393017)
+2025-09-18 14:56:49,652 - INFO - create_session
+2025-09-18 14:56:49,656 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393017)
+2025-09-18 14:56:49,656 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:56:49,657 - INFO - close_secure_channel
+2025-09-18 14:56:49,657 - INFO - Request to close socket received
+2025-09-18 14:56:49,657 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:56:49,657 - INFO - Socket has closed connection
+2025-09-18 14:56:49,657 - INFO - Cancelling request 3
+2025-09-18 14:56:49,657 - INFO - Thread ended
+2025-09-18 14:56:49,657 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:56:59,658 - INFO - close_session
+2025-09-18 14:56:59,658 - INFO - close_secure_channel
+2025-09-18 14:56:59,659 - INFO - Request to close socket received
+2025-09-18 14:56:59,659 - INFO - opening connection
+2025-09-18 14:56:59,682 - INFO - Thread started
+2025-09-18 14:56:59,686 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:56:59,686 - INFO - open_secure_channel
+2025-09-18 14:56:59,690 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393018)
+2025-09-18 14:56:59,691 - INFO - create_session
+2025-09-18 14:56:59,694 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393018)
+2025-09-18 14:56:59,695 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:56:59,696 - INFO - close_secure_channel
+2025-09-18 14:56:59,696 - INFO - Request to close socket received
+2025-09-18 14:56:59,696 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:56:59,696 - INFO - Socket has closed connection
+2025-09-18 14:56:59,697 - INFO - Cancelling request 3
+2025-09-18 14:56:59,697 - INFO - Thread ended
+2025-09-18 14:56:59,697 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:57:09,698 - INFO - close_session
+2025-09-18 14:57:09,699 - INFO - close_secure_channel
+2025-09-18 14:57:09,699 - INFO - Request to close socket received
+2025-09-18 14:57:09,700 - INFO - opening connection
+2025-09-18 14:57:09,703 - INFO - Thread started
+2025-09-18 14:57:09,706 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:57:09,706 - INFO - open_secure_channel
+2025-09-18 14:57:09,710 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393019)
+2025-09-18 14:57:09,711 - INFO - create_session
+2025-09-18 14:57:09,715 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393019)
+2025-09-18 14:57:09,715 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:57:09,716 - INFO - close_secure_channel
+2025-09-18 14:57:09,716 - INFO - Request to close socket received
+2025-09-18 14:57:09,716 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:57:09,716 - INFO - Socket has closed connection
+2025-09-18 14:57:09,717 - INFO - Cancelling request 3
+2025-09-18 14:57:09,717 - INFO - Thread ended
+2025-09-18 14:57:09,717 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:57:09,718 - INFO - Created new session b027db69-65e4-484a-b5ec-c40091ecd42c for client ('localhost', 'interactive')
+2025-09-18 14:57:14,401 - INFO - [RECEIVED] Data from ('127.0.0.1', 61669): {"command":"E1"}
+2025-09-18 14:57:14,401 - INFO - Created new session 18aadbd6-65cc-44af-a1c8-c6a55d5d1017 for client ('127.0.0.1', 61669)
+2025-09-18 14:58:57,024 - INFO - opening connection
+2025-09-18 14:58:57,028 - INFO - Thread started
+2025-09-18 14:58:57,032 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:58:57,032 - INFO - open_secure_channel
+2025-09-18 14:58:57,036 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393020)
+2025-09-18 14:58:57,036 - INFO - create_session
+2025-09-18 14:58:57,039 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393020)
+2025-09-18 14:58:57,039 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:58:57,039 - INFO - close_secure_channel
+2025-09-18 14:58:57,040 - INFO - Request to close socket received
+2025-09-18 14:58:57,040 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:58:57,040 - INFO - Socket has closed connection
+2025-09-18 14:58:57,040 - INFO - Cancelling request 3
+2025-09-18 14:58:57,040 - INFO - Thread ended
+2025-09-18 14:58:57,040 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:59:07,041 - INFO - close_session
+2025-09-18 14:59:07,041 - INFO - close_secure_channel
+2025-09-18 14:59:07,042 - INFO - Request to close socket received
+2025-09-18 14:59:07,042 - INFO - opening connection
+2025-09-18 14:59:07,063 - INFO - Thread started
+2025-09-18 14:59:07,067 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:59:07,068 - INFO - open_secure_channel
+2025-09-18 14:59:07,071 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393021)
+2025-09-18 14:59:07,072 - INFO - create_session
+2025-09-18 14:59:07,075 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393021)
+2025-09-18 14:59:07,075 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:59:07,076 - INFO - close_secure_channel
+2025-09-18 14:59:07,076 - INFO - Request to close socket received
+2025-09-18 14:59:07,076 - INFO - Socket has closed connection
+2025-09-18 14:59:07,076 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:59:07,076 - INFO - Cancelling request 3
+2025-09-18 14:59:07,076 - INFO - Thread ended
+2025-09-18 14:59:07,076 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:59:17,077 - INFO - close_session
+2025-09-18 14:59:17,077 - INFO - close_secure_channel
+2025-09-18 14:59:17,078 - INFO - Request to close socket received
+2025-09-18 14:59:17,078 - INFO - opening connection
+2025-09-18 14:59:17,081 - INFO - Thread started
+2025-09-18 14:59:17,083 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 14:59:17,084 - INFO - open_secure_channel
+2025-09-18 14:59:17,088 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393022)
+2025-09-18 14:59:17,088 - INFO - create_session
+2025-09-18 14:59:17,092 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393022)
+2025-09-18 14:59:17,093 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 14:59:17,093 - INFO - close_secure_channel
+2025-09-18 14:59:17,094 - INFO - Request to close socket received
+2025-09-18 14:59:17,094 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 14:59:17,094 - INFO - Socket has closed connection
+2025-09-18 14:59:17,094 - INFO - Cancelling request 3
+2025-09-18 14:59:17,095 - INFO - Thread ended
+2025-09-18 14:59:17,095 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 14:59:17,097 - INFO - Created new session 4fbb0b0f-f27f-4657-b9b3-04803fc34fc5 for client ('localhost', 'interactive')
+2025-09-18 14:59:42,569 - INFO - [RECEIVED] Data from ('127.0.0.1', 61725): {"command":"E2"}
+2025-09-18 14:59:42,570 - INFO - Created new session f003c7c1-5a80-4d2a-a548-46b775f67e16 for client ('127.0.0.1', 61725)
+2025-09-18 15:00:44,144 - INFO - opening connection
+2025-09-18 15:00:44,148 - INFO - Thread started
+2025-09-18 15:00:44,151 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:00:44,151 - INFO - open_secure_channel
+2025-09-18 15:00:44,155 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393023)
+2025-09-18 15:00:44,155 - INFO - create_session
+2025-09-18 15:00:44,159 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393023)
+2025-09-18 15:00:44,159 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:00:44,159 - INFO - close_secure_channel
+2025-09-18 15:00:44,159 - INFO - Request to close socket received
+2025-09-18 15:00:44,159 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:00:44,159 - INFO - Socket has closed connection
+2025-09-18 15:00:44,160 - INFO - Cancelling request 3
+2025-09-18 15:00:44,160 - INFO - Thread ended
+2025-09-18 15:00:44,160 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:00:54,160 - INFO - close_session
+2025-09-18 15:00:54,161 - INFO - close_secure_channel
+2025-09-18 15:00:54,161 - INFO - Request to close socket received
+2025-09-18 15:00:54,162 - INFO - opening connection
+2025-09-18 15:00:54,165 - INFO - Thread started
+2025-09-18 15:00:54,169 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:00:54,169 - INFO - open_secure_channel
+2025-09-18 15:00:54,172 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393024)
+2025-09-18 15:00:54,173 - INFO - create_session
+2025-09-18 15:00:54,177 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393024)
+2025-09-18 15:00:54,177 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:00:54,178 - INFO - close_secure_channel
+2025-09-18 15:00:54,178 - INFO - Request to close socket received
+2025-09-18 15:00:54,178 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:00:54,178 - INFO - Socket has closed connection
+2025-09-18 15:00:54,179 - INFO - Cancelling request 3
+2025-09-18 15:00:54,179 - INFO - Thread ended
+2025-09-18 15:00:54,179 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:01:04,180 - INFO - close_session
+2025-09-18 15:01:04,181 - INFO - close_secure_channel
+2025-09-18 15:01:04,181 - INFO - Request to close socket received
+2025-09-18 15:01:04,181 - INFO - opening connection
+2025-09-18 15:01:04,184 - INFO - Thread started
+2025-09-18 15:01:04,187 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:01:04,187 - INFO - open_secure_channel
+2025-09-18 15:01:04,190 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393025)
+2025-09-18 15:01:04,191 - INFO - create_session
+2025-09-18 15:01:04,195 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393025)
+2025-09-18 15:01:04,195 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:01:04,196 - INFO - close_secure_channel
+2025-09-18 15:01:04,196 - INFO - Request to close socket received
+2025-09-18 15:01:04,196 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:01:04,197 - INFO - Socket has closed connection
+2025-09-18 15:01:04,197 - INFO - Cancelling request 3
+2025-09-18 15:01:04,197 - INFO - Thread ended
+2025-09-18 15:01:04,197 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:01:04,199 - INFO - Created new session b944a432-b927-470a-88bf-130844eabda4 for client ('localhost', 'interactive')
+2025-09-18 15:04:25,243 - INFO - opening connection
+2025-09-18 15:04:25,247 - INFO - Thread started
+2025-09-18 15:04:25,251 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:04:25,251 - INFO - open_secure_channel
+2025-09-18 15:04:25,253 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393028)
+2025-09-18 15:04:25,253 - INFO - create_session
+2025-09-18 15:04:25,257 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393028)
+2025-09-18 15:04:25,257 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:04:25,257 - INFO - close_secure_channel
+2025-09-18 15:04:25,257 - INFO - Request to close socket received
+2025-09-18 15:04:25,257 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:04:25,257 - INFO - Socket has closed connection
+2025-09-18 15:04:25,257 - INFO - Cancelling request 3
+2025-09-18 15:04:25,258 - INFO - Thread ended
+2025-09-18 15:04:25,258 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:04:35,258 - INFO - close_session
+2025-09-18 15:04:35,258 - INFO - close_secure_channel
+2025-09-18 15:04:35,259 - INFO - Request to close socket received
+2025-09-18 15:04:35,260 - INFO - opening connection
+2025-09-18 15:04:35,262 - INFO - Thread started
+2025-09-18 15:04:35,266 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:04:35,266 - INFO - open_secure_channel
+2025-09-18 15:04:35,270 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393029)
+2025-09-18 15:04:35,271 - INFO - create_session
+2025-09-18 15:04:35,274 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393029)
+2025-09-18 15:04:35,275 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:04:35,275 - INFO - close_secure_channel
+2025-09-18 15:04:35,276 - INFO - Request to close socket received
+2025-09-18 15:04:35,276 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:04:35,276 - INFO - Socket has closed connection
+2025-09-18 15:04:35,276 - INFO - Cancelling request 3
+2025-09-18 15:04:35,276 - INFO - Thread ended
+2025-09-18 15:04:35,277 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:04:45,276 - INFO - close_session
+2025-09-18 15:04:45,277 - INFO - close_secure_channel
+2025-09-18 15:04:45,277 - INFO - Request to close socket received
+2025-09-18 15:04:45,277 - INFO - opening connection
+2025-09-18 15:04:45,298 - INFO - Thread started
+2025-09-18 15:04:45,301 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:04:45,301 - INFO - open_secure_channel
+2025-09-18 15:04:45,305 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393030)
+2025-09-18 15:04:45,306 - INFO - create_session
+2025-09-18 15:04:45,310 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393030)
+2025-09-18 15:04:45,310 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:04:45,311 - INFO - close_secure_channel
+2025-09-18 15:04:45,312 - INFO - Request to close socket received
+2025-09-18 15:04:45,312 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:04:45,312 - INFO - Socket has closed connection
+2025-09-18 15:04:45,312 - INFO - Cancelling request 3
+2025-09-18 15:04:45,312 - INFO - Thread ended
+2025-09-18 15:04:45,313 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:04:45,315 - INFO - Created new session c1a06eca-656f-49ee-89b5-0104ada23620 for client ('localhost', 'interactive')
+2025-09-18 15:05:58,702 - INFO - [RECEIVED] Data from ('127.0.0.1', 61986): {"command":"E7"}
+2025-09-18 15:05:58,702 - INFO - Created new session 03761c6e-74c8-4c25-912c-337eb0c2a068 for client ('127.0.0.1', 61986)
+2025-09-18 15:06:23,907 - INFO - [RECEIVED] Data from ('127.0.0.1', 61998): {"command":"E4"}
+2025-09-18 15:06:23,907 - INFO - Created new session 8f32fb3c-c516-47d3-a78a-c6a38cfed762 for client ('127.0.0.1', 61998)
+2025-09-18 15:06:45,906 - INFO - Removed session c1a06eca-656f-49ee-89b5-0104ada23620
+2025-09-18 15:09:32,801 - INFO - opening connection
+2025-09-18 15:09:32,805 - INFO - Thread started
+2025-09-18 15:09:32,808 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:09:32,808 - INFO - open_secure_channel
+2025-09-18 15:09:32,812 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393033)
+2025-09-18 15:09:32,812 - INFO - create_session
+2025-09-18 15:09:32,817 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393033)
+2025-09-18 15:09:32,817 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:09:32,817 - INFO - close_secure_channel
+2025-09-18 15:09:32,817 - INFO - Request to close socket received
+2025-09-18 15:09:32,817 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:09:32,817 - INFO - Socket has closed connection
+2025-09-18 15:09:32,817 - INFO - Cancelling request 3
+2025-09-18 15:09:32,817 - INFO - Thread ended
+2025-09-18 15:09:32,818 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:09:42,818 - INFO - close_session
+2025-09-18 15:09:42,818 - INFO - close_secure_channel
+2025-09-18 15:09:42,819 - INFO - Request to close socket received
+2025-09-18 15:09:42,819 - INFO - opening connection
+2025-09-18 15:09:42,837 - INFO - Thread started
+2025-09-18 15:09:42,840 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:09:42,841 - INFO - open_secure_channel
+2025-09-18 15:09:42,844 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393034)
+2025-09-18 15:09:42,845 - INFO - create_session
+2025-09-18 15:09:42,848 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393034)
+2025-09-18 15:09:42,849 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:09:42,849 - INFO - close_secure_channel
+2025-09-18 15:09:42,849 - INFO - Request to close socket received
+2025-09-18 15:09:42,849 - INFO - Socket has closed connection
+2025-09-18 15:09:42,849 - INFO - Cancelling request 3
+2025-09-18 15:09:42,849 - INFO - Thread ended
+2025-09-18 15:09:42,849 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:09:42,849 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:09:52,850 - INFO - close_session
+2025-09-18 15:09:52,851 - INFO - close_secure_channel
+2025-09-18 15:09:52,851 - INFO - Request to close socket received
+2025-09-18 15:09:52,851 - INFO - opening connection
+2025-09-18 15:09:52,855 - INFO - Thread started
+2025-09-18 15:09:52,858 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:09:52,859 - INFO - open_secure_channel
+2025-09-18 15:09:52,863 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393035)
+2025-09-18 15:09:52,863 - INFO - create_session
+2025-09-18 15:09:52,867 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393035)
+2025-09-18 15:09:52,868 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:09:52,869 - INFO - close_secure_channel
+2025-09-18 15:09:52,869 - INFO - Request to close socket received
+2025-09-18 15:09:52,870 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:09:52,870 - INFO - Socket has closed connection
+2025-09-18 15:09:52,870 - INFO - Cancelling request 3
+2025-09-18 15:09:52,870 - INFO - Thread ended
+2025-09-18 15:09:52,871 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:09:52,874 - INFO - Created new session fc9b806d-e3d7-411c-96b0-f8afc24c5546 for client ('localhost', 'interactive')
+2025-09-18 15:13:24,748 - INFO - opening connection
+2025-09-18 15:13:24,752 - INFO - Thread started
+2025-09-18 15:13:24,756 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:13:24,756 - INFO - open_secure_channel
+2025-09-18 15:13:24,759 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393037)
+2025-09-18 15:13:24,760 - INFO - create_session
+2025-09-18 15:13:24,763 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393037)
+2025-09-18 15:13:24,764 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:13:24,764 - INFO - close_secure_channel
+2025-09-18 15:13:24,764 - INFO - Request to close socket received
+2025-09-18 15:13:24,764 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:13:24,764 - INFO - Socket has closed connection
+2025-09-18 15:13:24,764 - INFO - Cancelling request 3
+2025-09-18 15:13:24,764 - INFO - Thread ended
+2025-09-18 15:13:24,764 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:13:34,765 - INFO - close_session
+2025-09-18 15:13:34,765 - INFO - close_secure_channel
+2025-09-18 15:13:34,766 - INFO - Request to close socket received
+2025-09-18 15:13:34,766 - INFO - opening connection
+2025-09-18 15:13:34,790 - INFO - Thread started
+2025-09-18 15:13:34,793 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:13:34,794 - INFO - open_secure_channel
+2025-09-18 15:13:34,798 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393038)
+2025-09-18 15:13:34,798 - INFO - create_session
+2025-09-18 15:13:34,802 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393038)
+2025-09-18 15:13:34,803 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:13:34,803 - INFO - close_secure_channel
+2025-09-18 15:13:34,804 - INFO - Request to close socket received
+2025-09-18 15:13:34,804 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:13:34,804 - INFO - Socket has closed connection
+2025-09-18 15:13:34,804 - INFO - Cancelling request 3
+2025-09-18 15:13:34,804 - INFO - Thread ended
+2025-09-18 15:13:34,805 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:13:44,806 - INFO - close_session
+2025-09-18 15:13:44,806 - INFO - close_secure_channel
+2025-09-18 15:13:44,807 - INFO - Request to close socket received
+2025-09-18 15:13:44,807 - INFO - opening connection
+2025-09-18 15:13:44,810 - INFO - Thread started
+2025-09-18 15:13:44,813 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:13:44,814 - INFO - open_secure_channel
+2025-09-18 15:13:44,818 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393040)
+2025-09-18 15:13:44,818 - INFO - create_session
+2025-09-18 15:13:44,822 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393040)
+2025-09-18 15:13:44,822 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:13:44,823 - INFO - close_secure_channel
+2025-09-18 15:13:44,823 - INFO - Request to close socket received
+2025-09-18 15:13:44,823 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:13:44,824 - INFO - Socket has closed connection
+2025-09-18 15:13:44,824 - INFO - Cancelling request 3
+2025-09-18 15:13:44,824 - INFO - Thread ended
+2025-09-18 15:13:44,824 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:13:44,827 - INFO - Created new session a8ef1fdb-c4fa-47c5-9a6b-c2e6fa790123 for client ('localhost', 'interactive')
+2025-09-18 15:13:57,475 - INFO - Removed session a8ef1fdb-c4fa-47c5-9a6b-c2e6fa790123
+2025-09-18 15:14:06,193 - INFO - opening connection
+2025-09-18 15:14:06,197 - INFO - Thread started
+2025-09-18 15:14:06,200 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:14:06,200 - INFO - open_secure_channel
+2025-09-18 15:14:06,204 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393041)
+2025-09-18 15:14:06,204 - INFO - create_session
+2025-09-18 15:14:06,208 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393041)
+2025-09-18 15:14:06,208 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:14:06,208 - INFO - close_secure_channel
+2025-09-18 15:14:06,208 - INFO - Request to close socket received
+2025-09-18 15:14:06,208 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:14:06,208 - INFO - Socket has closed connection
+2025-09-18 15:14:06,208 - INFO - Cancelling request 3
+2025-09-18 15:14:06,208 - INFO - Thread ended
+2025-09-18 15:14:06,209 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:14:16,209 - INFO - close_session
+2025-09-18 15:14:16,209 - INFO - close_secure_channel
+2025-09-18 15:14:16,210 - INFO - Request to close socket received
+2025-09-18 15:14:16,210 - INFO - opening connection
+2025-09-18 15:14:16,233 - INFO - Thread started
+2025-09-18 15:14:16,236 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:14:16,237 - INFO - open_secure_channel
+2025-09-18 15:14:16,240 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393042)
+2025-09-18 15:14:16,241 - INFO - create_session
+2025-09-18 15:14:16,244 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393042)
+2025-09-18 15:14:16,244 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:14:16,245 - INFO - close_secure_channel
+2025-09-18 15:14:16,245 - INFO - Request to close socket received
+2025-09-18 15:14:16,246 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:14:16,246 - INFO - Socket has closed connection
+2025-09-18 15:14:16,246 - INFO - Cancelling request 3
+2025-09-18 15:14:16,246 - INFO - Thread ended
+2025-09-18 15:14:16,246 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:14:26,247 - INFO - close_session
+2025-09-18 15:14:26,247 - INFO - close_secure_channel
+2025-09-18 15:14:26,248 - INFO - Request to close socket received
+2025-09-18 15:14:26,248 - INFO - opening connection
+2025-09-18 15:14:26,265 - INFO - Thread started
+2025-09-18 15:14:26,269 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:14:26,269 - INFO - open_secure_channel
+2025-09-18 15:14:26,272 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393043)
+2025-09-18 15:14:26,273 - INFO - create_session
+2025-09-18 15:14:26,278 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393043)
+2025-09-18 15:14:26,279 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:14:26,279 - INFO - close_secure_channel
+2025-09-18 15:14:26,280 - INFO - Request to close socket received
+2025-09-18 15:14:26,280 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:14:26,280 - INFO - Socket has closed connection
+2025-09-18 15:14:26,281 - INFO - Cancelling request 3
+2025-09-18 15:14:26,281 - INFO - Thread ended
+2025-09-18 15:14:26,281 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:14:26,284 - INFO - Created new session 7941873d-7629-4fac-9c7e-50be87a29ca8 for client ('localhost', 'interactive')
+2025-09-18 15:15:22,880 - INFO - [STATS] Active sessions: 1
+2025-09-18 15:15:22,880 - INFO - [STATS] Total commands: 2, Success rate: 0.0%
+2025-09-18 15:15:52,774 - INFO - Removed session 7941873d-7629-4fac-9c7e-50be87a29ca8
+2025-09-18 15:17:46,621 - INFO - opening connection
+2025-09-18 15:17:46,640 - INFO - Thread started
+2025-09-18 15:17:46,643 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:17:46,643 - INFO - open_secure_channel
+2025-09-18 15:17:46,647 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393047)
+2025-09-18 15:17:46,647 - INFO - create_session
+2025-09-18 15:17:46,651 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393047)
+2025-09-18 15:17:46,651 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:17:46,651 - INFO - close_secure_channel
+2025-09-18 15:17:46,651 - INFO - Request to close socket received
+2025-09-18 15:17:46,651 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:17:46,651 - INFO - Socket has closed connection
+2025-09-18 15:17:46,651 - INFO - Cancelling request 3
+2025-09-18 15:17:46,651 - INFO - Thread ended
+2025-09-18 15:17:46,652 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:17:56,652 - INFO - close_session
+2025-09-18 15:17:56,653 - INFO - close_secure_channel
+2025-09-18 15:17:56,653 - INFO - Request to close socket received
+2025-09-18 15:17:56,653 - INFO - opening connection
+2025-09-18 15:17:56,656 - INFO - Thread started
+2025-09-18 15:17:56,661 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:17:56,661 - INFO - open_secure_channel
+2025-09-18 15:17:56,665 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393048)
+2025-09-18 15:17:56,666 - INFO - create_session
+2025-09-18 15:17:56,670 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393048)
+2025-09-18 15:17:56,670 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:17:56,671 - INFO - close_secure_channel
+2025-09-18 15:17:56,671 - INFO - Request to close socket received
+2025-09-18 15:17:56,671 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:17:56,673 - INFO - Socket has closed connection
+2025-09-18 15:17:56,673 - INFO - Cancelling request 3
+2025-09-18 15:17:56,673 - INFO - Thread ended
+2025-09-18 15:17:56,673 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:18:06,674 - INFO - close_session
+2025-09-18 15:18:06,674 - INFO - close_secure_channel
+2025-09-18 15:18:06,675 - INFO - Request to close socket received
+2025-09-18 15:18:06,675 - INFO - opening connection
+2025-09-18 15:18:06,678 - INFO - Thread started
+2025-09-18 15:18:06,681 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:18:06,681 - INFO - open_secure_channel
+2025-09-18 15:18:06,685 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393049)
+2025-09-18 15:18:06,686 - INFO - create_session
+2025-09-18 15:18:06,690 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393049)
+2025-09-18 15:18:06,690 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:18:06,691 - INFO - close_secure_channel
+2025-09-18 15:18:06,691 - INFO - Request to close socket received
+2025-09-18 15:18:06,691 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:18:06,692 - INFO - Socket has closed connection
+2025-09-18 15:18:06,692 - INFO - Cancelling request 3
+2025-09-18 15:18:06,692 - INFO - Thread ended
+2025-09-18 15:18:06,692 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:18:06,694 - INFO - Created new session 3613f2d3-ab2f-4325-b814-fff4b2a5b57e for client ('localhost', 'interactive')
+2025-09-18 15:18:17,981 - INFO - Removed session 3613f2d3-ab2f-4325-b814-fff4b2a5b57e
+2025-09-18 15:18:33,540 - INFO - Removed session fc9b806d-e3d7-411c-96b0-f8afc24c5546
+2025-09-18 15:18:49,436 - INFO - opening connection
+2025-09-18 15:18:49,440 - INFO - Thread started
+2025-09-18 15:18:49,444 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:18:49,444 - INFO - open_secure_channel
+2025-09-18 15:18:49,448 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393050)
+2025-09-18 15:18:49,448 - INFO - create_session
+2025-09-18 15:18:49,452 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393050)
+2025-09-18 15:18:49,452 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:18:49,452 - INFO - close_secure_channel
+2025-09-18 15:18:49,452 - INFO - Request to close socket received
+2025-09-18 15:18:49,452 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:18:49,452 - INFO - Socket has closed connection
+2025-09-18 15:18:49,452 - INFO - Cancelling request 3
+2025-09-18 15:18:49,452 - INFO - Thread ended
+2025-09-18 15:18:49,453 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:18:59,454 - INFO - close_session
+2025-09-18 15:18:59,454 - INFO - close_secure_channel
+2025-09-18 15:18:59,454 - INFO - Request to close socket received
+2025-09-18 15:18:59,454 - INFO - opening connection
+2025-09-18 15:18:59,470 - INFO - Thread started
+2025-09-18 15:18:59,474 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:18:59,474 - INFO - open_secure_channel
+2025-09-18 15:18:59,478 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393051)
+2025-09-18 15:18:59,478 - INFO - create_session
+2025-09-18 15:18:59,482 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393051)
+2025-09-18 15:18:59,482 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:18:59,483 - INFO - close_secure_channel
+2025-09-18 15:18:59,483 - INFO - Request to close socket received
+2025-09-18 15:18:59,483 - INFO - Socket has closed connection
+2025-09-18 15:18:59,483 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:18:59,483 - INFO - Cancelling request 3
+2025-09-18 15:18:59,483 - INFO - Thread ended
+2025-09-18 15:18:59,483 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:19:09,484 - INFO - close_session
+2025-09-18 15:19:09,485 - INFO - close_secure_channel
+2025-09-18 15:19:09,485 - INFO - Request to close socket received
+2025-09-18 15:19:09,486 - INFO - opening connection
+2025-09-18 15:19:09,488 - INFO - Thread started
+2025-09-18 15:19:09,492 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 15:19:09,492 - INFO - open_secure_channel
+2025-09-18 15:19:09,496 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785393052)
+2025-09-18 15:19:09,497 - INFO - create_session
+2025-09-18 15:19:09,501 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785393052)
+2025-09-18 15:19:09,501 - WARNING - ServiceFault from server received  in response to CreateSessionRequest
+2025-09-18 15:19:09,501 - INFO - close_secure_channel
+2025-09-18 15:19:09,501 - INFO - Request to close socket received
+2025-09-18 15:19:09,501 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 15:19:09,501 - INFO - Socket has closed connection
+2025-09-18 15:19:09,501 - INFO - Cancelling request 3
+2025-09-18 15:19:09,501 - INFO - Thread ended
+2025-09-18 15:19:09,501 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 15:19:09,502 - INFO - Created new session c3c3f5d7-e432-406b-bce4-b01bc59e75d9 for client ('localhost', 'interactive')
+2025-09-18 15:19:15,156 - INFO - Removed session c3c3f5d7-e432-406b-bce4-b01bc59e75d9
+2025-09-18 16:02:34,718 - INFO - opening connection
+2025-09-18 16:02:34,737 - INFO - Thread started
+2025-09-18 16:02:34,741 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 16:02:34,741 - INFO - open_secure_channel
+2025-09-18 16:02:34,743 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785203011)
+2025-09-18 16:02:34,743 - INFO - create_session
+2025-09-18 16:02:34,751 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785203011)
+2025-09-18 16:02:34,754 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-18 16:02:34,754 - INFO - activate_session
+2025-09-18 16:02:34,763 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785203011)
+2025-09-18 16:02:34,764 - INFO - Created new session 661d2db0-89d1-4ac9-9271-43153d441b1e for client ('localhost', 'interactive')
+2025-09-18 16:02:56,780 - INFO - [RECEIVED] Data from ('127.0.0.1', 50445): {"command":"A1"}
+2025-09-18 16:02:56,780 - INFO - Created new session 4070f73c-d607-4225-bbf4-f4d12c3cfc35 for client ('127.0.0.1', 50445)
+2025-09-18 16:02:56,781 - INFO - read
+2025-09-18 16:02:56,787 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785203011)
+2025-09-18 16:02:56,888 - INFO - read
+2025-09-18 16:02:56,895 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785203011)
+2025-09-18 16:03:16,763 - INFO - open_secure_channel
+2025-09-18 16:03:16,768 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785203011)
+2025-09-18 16:03:16,769 - INFO - read
+2025-09-18 16:03:16,774 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785203011)
+2025-09-18 16:03:25,468 - INFO - Removed session 661d2db0-89d1-4ac9-9271-43153d441b1e
+2025-09-18 16:03:25,469 - INFO - close_session
+2025-09-18 16:03:25,474 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785203011)
+2025-09-18 16:03:25,475 - INFO - close_secure_channel
+2025-09-18 16:03:25,475 - INFO - Request to close socket received
+2025-09-18 16:03:25,475 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 16:03:25,476 - INFO - Socket has closed connection
+2025-09-18 16:03:25,476 - INFO - Cancelling request 9
+2025-09-18 16:03:25,476 - INFO - Thread ended
+2025-09-18 16:03:25,477 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 16:03:25,477 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-18 16:04:50,873 - INFO - opening connection
+2025-09-18 16:04:50,878 - INFO - Thread started
+2025-09-18 16:04:50,881 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 16:04:50,881 - INFO - open_secure_channel
+2025-09-18 16:04:50,885 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785203012)
+2025-09-18 16:04:50,885 - INFO - create_session
+2025-09-18 16:04:50,892 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785203012)
+2025-09-18 16:04:50,895 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-18 16:04:50,895 - INFO - activate_session
+2025-09-18 16:04:50,903 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785203012)
+2025-09-18 16:04:50,904 - INFO - Created new session 4cc7cba2-2ece-45f4-af12-e4347402c0e0 for client ('localhost', 'interactive')
+2025-09-18 16:05:12,012 - INFO - [RECEIVED] Data from ('127.0.0.1', 50543): {"command":"A1"}
+2025-09-18 16:05:12,012 - INFO - Created new session 2f06f73e-465b-4bc8-a870-7c768d353605 for client ('127.0.0.1', 50543)
+2025-09-18 16:05:12,012 - INFO - read
+2025-09-18 16:05:12,018 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785203012)
+2025-09-18 16:05:12,118 - INFO - read
+2025-09-18 16:05:12,125 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785203012)
+2025-09-18 16:05:31,612 - INFO - Removed session 4cc7cba2-2ece-45f4-af12-e4347402c0e0
+2025-09-18 16:05:31,612 - INFO - close_session
+2025-09-18 16:05:31,618 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785203012)
+2025-09-18 16:05:31,619 - INFO - close_secure_channel
+2025-09-18 16:05:31,619 - INFO - Request to close socket received
+2025-09-18 16:05:31,620 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 16:05:31,620 - INFO - Socket has closed connection
+2025-09-18 16:05:31,620 - INFO - Cancelling request 7
+2025-09-18 16:05:31,620 - INFO - Thread ended
+2025-09-18 16:05:31,620 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 16:05:31,621 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-18 16:17:06,009 - INFO - opening connection
+2025-09-18 16:17:06,014 - INFO - Thread started
+2025-09-18 16:17:06,017 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-18 16:17:06,017 - INFO - open_secure_channel
+2025-09-18 16:17:06,020 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785203013)
+2025-09-18 16:17:06,020 - INFO - create_session
+2025-09-18 16:17:06,026 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785203013)
+2025-09-18 16:17:06,029 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-18 16:17:06,029 - INFO - activate_session
+2025-09-18 16:17:06,036 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785203013)
+2025-09-18 16:17:06,037 - INFO - Created new session 350374af-1501-450f-b79c-771ecaa0ab2e for client ('localhost', 'interactive')
+2025-09-18 16:17:26,763 - INFO - [RECEIVED] Data from ('127.0.0.1', 50935): {"command":"A2"}
+2025-09-18 16:17:26,763 - INFO - Created new session 2a8a0efb-d0ca-4f85-b485-2858f852705c for client ('127.0.0.1', 50935)
+2025-09-18 16:17:26,763 - INFO - read
+2025-09-18 16:17:26,769 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785203013)
+2025-09-18 16:17:26,870 - INFO - read
+2025-09-18 16:17:26,877 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785203013)
+2025-09-18 16:17:45,123 - INFO - Removed session 350374af-1501-450f-b79c-771ecaa0ab2e
+2025-09-18 16:17:45,124 - INFO - close_session
+2025-09-18 16:17:45,129 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785203013)
+2025-09-18 16:17:45,130 - INFO - close_secure_channel
+2025-09-18 16:17:45,131 - INFO - Request to close socket received
+2025-09-18 16:17:45,131 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-18 16:17:45,131 - INFO - Socket has closed connection
+2025-09-18 16:17:45,131 - INFO - Cancelling request 7
+2025-09-18 16:17:45,132 - INFO - Thread ended
+2025-09-18 16:17:45,132 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-18 16:17:45,132 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-19 10:03:28,563 - INFO - opening connection
+2025-09-19 10:03:28,570 - INFO - Thread started
+2025-09-19 10:03:28,573 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-19 10:03:28,574 - INFO - open_secure_channel
+2025-09-19 10:03:28,578 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703008)
+2025-09-19 10:03:28,579 - INFO - create_session
+2025-09-19 10:03:28,584 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784703008)
+2025-09-19 10:03:28,588 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-19 10:03:28,588 - INFO - activate_session
+2025-09-19 10:03:28,596 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784703008)
+2025-09-19 10:03:28,597 - INFO - Created new session a7b53f5e-d3c1-476c-83e6-77b07518c4a9 for client ('localhost', 'interactive')
+2025-09-19 10:03:55,156 - INFO - [RECEIVED] Data from ('127.0.0.1', 51909): {"command":"A1"}
+2025-09-19 10:03:55,157 - INFO - Created new session 3e058bce-585e-4741-a604-9de30afa0e9d for client ('127.0.0.1', 51909)
+2025-09-19 10:03:55,157 - INFO - read
+2025-09-19 10:03:55,162 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784703008)
+2025-09-19 10:03:55,262 - INFO - read
+2025-09-19 10:03:55,268 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784703008)
+2025-09-19 10:04:10,594 - INFO - open_secure_channel
+2025-09-19 10:04:10,599 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703008)
+2025-09-19 10:04:10,599 - INFO - read
+2025-09-19 10:04:10,603 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784703008)
+2025-09-19 10:04:52,608 - INFO - open_secure_channel
+2025-09-19 10:04:52,611 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703008)
+2025-09-19 10:04:52,612 - INFO - read
+2025-09-19 10:04:52,616 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784703008)
+2025-09-19 10:05:15,065 - INFO - [RECEIVED] Data from ('127.0.0.1', 51923): {"command":"A7S"}
+2025-09-19 10:05:15,066 - INFO - Created new session 827b76d2-9840-4597-94a3-6ec95e6dbced for client ('127.0.0.1', 51923)
+2025-09-19 10:05:15,066 - INFO - read
+2025-09-19 10:05:15,073 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784703008)
+2025-09-19 10:05:15,174 - INFO - read
+2025-09-19 10:05:15,179 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784703008)
+2025-09-19 10:05:34,623 - INFO - open_secure_channel
+2025-09-19 10:05:34,627 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703008)
+2025-09-19 10:05:34,628 - INFO - read
+2025-09-19 10:05:34,632 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784703008)
+2025-09-19 10:06:09,376 - INFO - Removed session a7b53f5e-d3c1-476c-83e6-77b07518c4a9
+2025-09-19 10:06:09,377 - INFO - close_session
+2025-09-19 10:06:09,384 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784703008)
+2025-09-19 10:06:09,385 - INFO - close_secure_channel
+2025-09-19 10:06:09,385 - INFO - Request to close socket received
+2025-09-19 10:06:09,386 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-19 10:06:09,386 - INFO - Socket has closed connection
+2025-09-19 10:06:09,386 - INFO - Cancelling request 15
+2025-09-19 10:06:09,386 - INFO - Thread ended
+2025-09-19 10:06:09,387 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-19 10:06:09,387 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-19 10:11:58,053 - INFO - opening connection
+2025-09-19 10:11:58,057 - INFO - Thread started
+2025-09-19 10:11:58,060 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-19 10:11:58,060 - INFO - open_secure_channel
+2025-09-19 10:11:58,062 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703009)
+2025-09-19 10:11:58,062 - INFO - create_session
+2025-09-19 10:11:58,069 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784703009)
+2025-09-19 10:11:58,073 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-19 10:11:58,073 - INFO - activate_session
+2025-09-19 10:11:58,080 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784703009)
+2025-09-19 10:11:58,081 - INFO - Created new session b9275c90-a09a-4049-8190-60819cc0e133 for client ('localhost', 'interactive')
+2025-09-19 10:12:40,083 - INFO - open_secure_channel
+2025-09-19 10:12:40,087 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703009)
+2025-09-19 10:12:40,087 - INFO - read
+2025-09-19 10:12:40,091 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784703009)
+2025-09-19 10:12:52,552 - INFO - [RECEIVED] Data from ('127.0.0.1', 52194): {"command":"A1"}
+2025-09-19 10:12:52,552 - INFO - Created new session 5baa8de8-3222-43c1-bed9-c1eb26062a93 for client ('127.0.0.1', 52194)
+2025-09-19 10:12:52,553 - INFO - read
+2025-09-19 10:12:52,559 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784703009)
+2025-09-19 10:12:52,659 - INFO - read
+2025-09-19 10:12:52,665 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784703009)
+2025-09-19 10:13:22,098 - INFO - open_secure_channel
+2025-09-19 10:13:22,102 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703009)
+2025-09-19 10:13:22,102 - INFO - read
+2025-09-19 10:13:22,106 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784703009)
+2025-09-19 10:14:04,118 - INFO - open_secure_channel
+2025-09-19 10:14:04,122 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703009)
+2025-09-19 10:14:04,123 - INFO - read
+2025-09-19 10:14:04,126 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784703009)
+2025-09-19 10:14:17,864 - INFO - [RECEIVED] Data from ('127.0.0.1', 52213): {"command":"A7S"}
+2025-09-19 10:14:17,864 - INFO - Created new session 2aafcc91-7150-4cfb-9340-3970799dbbed for client ('127.0.0.1', 52213)
+2025-09-19 10:14:17,864 - INFO - read
+2025-09-19 10:14:17,870 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784703009)
+2025-09-19 10:14:17,971 - INFO - read
+2025-09-19 10:14:17,976 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784703009)
+2025-09-19 10:14:46,139 - INFO - open_secure_channel
+2025-09-19 10:14:46,143 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784703009)
+2025-09-19 10:14:46,144 - INFO - read
+2025-09-19 10:14:46,147 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784703009)
+2025-09-19 10:15:25,352 - INFO - Removed session b9275c90-a09a-4049-8190-60819cc0e133
+2025-09-19 10:15:25,353 - INFO - close_session
+2025-09-19 10:15:25,360 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784703009)
+2025-09-19 10:15:25,361 - INFO - close_secure_channel
+2025-09-19 10:15:25,361 - INFO - Request to close socket received
+2025-09-19 10:15:25,362 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-19 10:15:25,362 - INFO - Socket has closed connection
+2025-09-19 10:15:25,362 - INFO - Cancelling request 17
+2025-09-19 10:15:25,362 - INFO - Thread ended
+2025-09-19 10:15:25,362 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-19 10:15:25,363 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-19 15:49:58,986 - INFO - opening connection
+2025-09-19 15:49:58,993 - INFO - Thread started
+2025-09-19 15:49:58,996 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-19 15:49:58,996 - INFO - open_secure_channel
+2025-09-19 15:49:58,998 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713008)
+2025-09-19 15:49:58,998 - INFO - create_session
+2025-09-19 15:49:59,005 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784713008)
+2025-09-19 15:49:59,008 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-19 15:49:59,008 - INFO - activate_session
+2025-09-19 15:49:59,017 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784713008)
+2025-09-19 15:49:59,017 - INFO - Created new session b9027c35-2d1e-41c3-82c8-3742588b7e12 for client ('localhost', 'interactive')
+2025-09-19 15:50:28,215 - INFO - [RECEIVED] Data from ('127.0.0.1', 51842): {"command":"A2"}
+2025-09-19 15:50:28,215 - INFO - Created new session 17c61155-b2cd-4211-93e0-f8f180b09240 for client ('127.0.0.1', 51842)
+2025-09-19 15:50:28,215 - INFO - read
+2025-09-19 15:50:28,223 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784713008)
+2025-09-19 15:50:28,324 - INFO - read
+2025-09-19 15:50:28,330 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784713008)
+2025-09-19 15:50:41,025 - INFO - open_secure_channel
+2025-09-19 15:50:41,029 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713008)
+2025-09-19 15:50:41,030 - INFO - read
+2025-09-19 15:50:41,034 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713008)
+2025-09-19 15:51:23,043 - INFO - open_secure_channel
+2025-09-19 15:51:23,047 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713008)
+2025-09-19 15:51:23,048 - INFO - read
+2025-09-19 15:51:23,053 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713008)
+2025-09-19 15:52:05,059 - INFO - open_secure_channel
+2025-09-19 15:52:05,062 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713008)
+2025-09-19 15:52:05,063 - INFO - read
+2025-09-19 15:52:05,066 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713008)
+2025-09-19 15:52:47,080 - INFO - open_secure_channel
+2025-09-19 15:52:47,085 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713008)
+2025-09-19 15:52:47,085 - INFO - read
+2025-09-19 15:52:47,089 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713008)
+2025-09-19 15:53:01,608 - INFO - Removed session b9027c35-2d1e-41c3-82c8-3742588b7e12
+2025-09-19 15:53:01,608 - INFO - close_session
+2025-09-19 15:53:01,615 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784713008)
+2025-09-19 15:53:01,616 - INFO - close_secure_channel
+2025-09-19 15:53:01,617 - INFO - Request to close socket received
+2025-09-19 15:53:01,617 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-19 15:53:01,617 - INFO - Socket has closed connection
+2025-09-19 15:53:01,617 - INFO - Cancelling request 15
+2025-09-19 15:53:01,617 - INFO - Thread ended
+2025-09-19 15:53:01,618 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-19 15:53:01,618 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-19 16:31:01,945 - INFO - opening connection
+2025-09-19 16:31:01,949 - INFO - Thread started
+2025-09-19 16:31:01,952 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-19 16:31:01,953 - INFO - open_secure_channel
+2025-09-19 16:31:01,955 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713009)
+2025-09-19 16:31:01,955 - INFO - create_session
+2025-09-19 16:31:01,962 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784713009)
+2025-09-19 16:31:01,965 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-19 16:31:01,965 - INFO - activate_session
+2025-09-19 16:31:01,973 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784713009)
+2025-09-19 16:31:01,974 - INFO - Created new session d09d909d-33ac-4eb6-a9fc-e0f91ee7bf2a for client ('localhost', 'interactive')
+2025-09-19 16:31:43,974 - INFO - open_secure_channel
+2025-09-19 16:31:43,978 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713009)
+2025-09-19 16:31:43,978 - INFO - read
+2025-09-19 16:31:43,982 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713009)
+2025-09-19 16:31:49,619 - INFO - [RECEIVED] Data from ('127.0.0.1', 52250): {"command":"A3"}
+2025-09-19 16:31:49,619 - INFO - Created new session ae3ae71a-7830-4aca-af4c-40944a147384 for client ('127.0.0.1', 52250)
+2025-09-19 16:31:49,619 - INFO - read
+2025-09-19 16:31:49,625 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784713009)
+2025-09-19 16:31:49,726 - INFO - read
+2025-09-19 16:31:49,733 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784713009)
+2025-09-19 16:32:25,985 - INFO - open_secure_channel
+2025-09-19 16:32:25,988 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713009)
+2025-09-19 16:32:25,988 - INFO - read
+2025-09-19 16:32:25,993 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713009)
+2025-09-19 16:33:08,004 - INFO - open_secure_channel
+2025-09-19 16:33:08,009 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713009)
+2025-09-19 16:33:08,010 - INFO - read
+2025-09-19 16:33:08,013 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713009)
+2025-09-19 16:33:37,951 - INFO - Removed session d09d909d-33ac-4eb6-a9fc-e0f91ee7bf2a
+2025-09-19 16:33:37,952 - INFO - close_session
+2025-09-19 16:33:37,958 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784713009)
+2025-09-19 16:33:37,958 - INFO - close_secure_channel
+2025-09-19 16:33:37,959 - INFO - Request to close socket received
+2025-09-19 16:33:37,959 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-19 16:33:37,959 - INFO - Socket has closed connection
+2025-09-19 16:33:37,960 - INFO - Cancelling request 13
+2025-09-19 16:33:37,960 - INFO - Thread ended
+2025-09-19 16:33:37,960 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-19 16:33:37,960 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-19 16:50:24,622 - INFO - opening connection
+2025-09-19 16:50:24,626 - INFO - Thread started
+2025-09-19 16:50:24,632 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-19 16:50:24,632 - INFO - open_secure_channel
+2025-09-19 16:50:24,636 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713010)
+2025-09-19 16:50:24,636 - INFO - create_session
+2025-09-19 16:50:24,642 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784713010)
+2025-09-19 16:50:24,645 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-19 16:50:24,645 - INFO - activate_session
+2025-09-19 16:50:24,654 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784713010)
+2025-09-19 16:50:24,654 - INFO - Created new session 425577e5-984f-43dd-820c-bbc62b8065e3 for client ('localhost', 'interactive')
+2025-09-19 16:51:06,657 - INFO - open_secure_channel
+2025-09-19 16:51:06,662 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713010)
+2025-09-19 16:51:06,663 - INFO - read
+2025-09-19 16:51:06,667 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713010)
+2025-09-19 16:51:44,391 - INFO - Removed session 425577e5-984f-43dd-820c-bbc62b8065e3
+2025-09-19 16:51:44,392 - INFO - close_session
+2025-09-19 16:51:44,399 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784713010)
+2025-09-19 16:51:44,400 - INFO - close_secure_channel
+2025-09-19 16:51:44,400 - INFO - Request to close socket received
+2025-09-19 16:51:44,400 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-19 16:51:44,400 - INFO - Socket has closed connection
+2025-09-19 16:51:44,401 - INFO - Cancelling request 7
+2025-09-19 16:51:44,401 - INFO - Thread ended
+2025-09-19 16:51:44,401 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-19 16:51:44,401 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-19 16:54:16,809 - INFO - opening connection
+2025-09-19 16:54:16,813 - INFO - Thread started
+2025-09-19 16:54:16,817 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-19 16:54:16,817 - INFO - open_secure_channel
+2025-09-19 16:54:16,821 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713011)
+2025-09-19 16:54:16,821 - INFO - create_session
+2025-09-19 16:54:16,827 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784713011)
+2025-09-19 16:54:16,830 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-19 16:54:16,830 - INFO - activate_session
+2025-09-19 16:54:16,837 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784713011)
+2025-09-19 16:54:16,837 - INFO - Created new session ea05551c-662c-42a4-a8b8-e6982f72d740 for client ('localhost', 'interactive')
+2025-09-19 16:54:58,856 - INFO - open_secure_channel
+2025-09-19 16:54:58,860 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713011)
+2025-09-19 16:54:58,861 - INFO - read
+2025-09-19 16:54:58,865 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713011)
+2025-09-19 16:55:03,585 - INFO - [RECEIVED] Data from ('127.0.0.1', 52480): {"command":"A3"}
+2025-09-19 16:55:03,585 - INFO - Created new session 2a48ca4e-d42a-4ce1-996a-cda1f76284c3 for client ('127.0.0.1', 52480)
+2025-09-19 16:55:03,585 - INFO - read
+2025-09-19 16:55:03,592 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784713011)
+2025-09-19 16:55:03,693 - INFO - read
+2025-09-19 16:55:03,699 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784713011)
+2025-09-19 16:55:40,900 - INFO - open_secure_channel
+2025-09-19 16:55:40,904 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713011)
+2025-09-19 16:55:40,905 - INFO - read
+2025-09-19 16:55:40,908 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713011)
+2025-09-19 16:56:16,155 - INFO - Removed session ea05551c-662c-42a4-a8b8-e6982f72d740
+2025-09-19 16:56:16,156 - INFO - close_session
+2025-09-19 16:56:16,162 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784713011)
+2025-09-19 16:56:16,163 - INFO - close_secure_channel
+2025-09-19 16:56:16,163 - INFO - Request to close socket received
+2025-09-19 16:56:16,164 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-19 16:56:16,164 - INFO - Socket has closed connection
+2025-09-19 16:56:16,164 - INFO - Cancelling request 11
+2025-09-19 16:56:16,164 - INFO - Thread ended
+2025-09-19 16:56:16,165 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-19 16:56:16,165 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-19 16:57:06,728 - INFO - opening connection
+2025-09-19 16:57:06,743 - INFO - Thread started
+2025-09-19 16:57:06,746 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-19 16:57:06,746 - INFO - open_secure_channel
+2025-09-19 16:57:06,748 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 16:57:06,748 - INFO - create_session
+2025-09-19 16:57:06,755 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784713012)
+2025-09-19 16:57:06,758 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-19 16:57:06,758 - INFO - activate_session
+2025-09-19 16:57:06,766 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784713012)
+2025-09-19 16:57:06,767 - INFO - Created new session 56d78487-56ce-49ba-9394-7d0bff311e18 for client ('localhost', 'interactive')
+2025-09-19 16:57:46,371 - INFO - [RECEIVED] Data from ('127.0.0.1', 52538): {"command":"A4"}
+2025-09-19 16:57:46,372 - INFO - Created new session 1981ea6f-355a-4b9e-a61b-0d99f5de4f03 for client ('127.0.0.1', 52538)
+2025-09-19 16:57:46,372 - INFO - read
+2025-09-19 16:57:46,379 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784713012)
+2025-09-19 16:57:46,479 - INFO - read
+2025-09-19 16:57:46,485 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784713012)
+2025-09-19 16:57:48,771 - INFO - open_secure_channel
+2025-09-19 16:57:48,775 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 16:57:48,776 - INFO - read
+2025-09-19 16:57:48,780 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 16:58:30,794 - INFO - open_secure_channel
+2025-09-19 16:58:30,797 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 16:58:30,798 - INFO - read
+2025-09-19 16:58:30,802 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 16:59:12,814 - INFO - open_secure_channel
+2025-09-19 16:59:12,818 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 16:59:12,819 - INFO - read
+2025-09-19 16:59:12,824 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 16:59:54,825 - INFO - open_secure_channel
+2025-09-19 16:59:54,829 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 16:59:54,830 - INFO - read
+2025-09-19 16:59:54,833 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:00:36,840 - INFO - open_secure_channel
+2025-09-19 17:00:36,844 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:00:36,844 - INFO - read
+2025-09-19 17:00:36,849 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:01:18,858 - INFO - open_secure_channel
+2025-09-19 17:01:18,862 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:01:18,863 - INFO - read
+2025-09-19 17:01:18,866 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:02:00,873 - INFO - open_secure_channel
+2025-09-19 17:02:00,877 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:02:00,878 - INFO - read
+2025-09-19 17:02:00,881 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:02:36,772 - INFO - [STATS] Active sessions: 2
+2025-09-19 17:02:36,772 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-09-19 17:02:42,883 - INFO - open_secure_channel
+2025-09-19 17:02:42,887 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:02:42,888 - INFO - read
+2025-09-19 17:02:42,893 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:03:24,902 - INFO - open_secure_channel
+2025-09-19 17:03:24,906 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:03:24,907 - INFO - read
+2025-09-19 17:03:24,911 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:04:06,917 - INFO - open_secure_channel
+2025-09-19 17:04:06,921 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:04:06,922 - INFO - read
+2025-09-19 17:04:06,925 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:04:48,936 - INFO - open_secure_channel
+2025-09-19 17:04:48,939 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:04:48,940 - INFO - read
+2025-09-19 17:04:48,944 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:05:30,946 - INFO - open_secure_channel
+2025-09-19 17:05:30,950 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:05:30,951 - INFO - read
+2025-09-19 17:05:30,956 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:06:12,959 - INFO - open_secure_channel
+2025-09-19 17:06:12,962 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:06:12,962 - INFO - read
+2025-09-19 17:06:12,965 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:06:54,967 - INFO - open_secure_channel
+2025-09-19 17:06:54,971 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:06:54,971 - INFO - read
+2025-09-19 17:06:54,976 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:07:36,773 - INFO - [STATS] Active sessions: 2
+2025-09-19 17:07:36,773 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-09-19 17:07:36,988 - INFO - open_secure_channel
+2025-09-19 17:07:36,992 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:07:36,992 - INFO - read
+2025-09-19 17:07:36,996 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:08:19,011 - INFO - open_secure_channel
+2025-09-19 17:08:19,015 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:08:19,015 - INFO - read
+2025-09-19 17:08:19,018 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:09:01,026 - INFO - open_secure_channel
+2025-09-19 17:09:01,029 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:09:01,029 - INFO - read
+2025-09-19 17:09:01,033 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:09:43,049 - INFO - open_secure_channel
+2025-09-19 17:09:43,052 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:09:43,052 - INFO - read
+2025-09-19 17:09:43,056 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:10:25,057 - INFO - open_secure_channel
+2025-09-19 17:10:25,060 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:10:25,061 - INFO - read
+2025-09-19 17:10:25,064 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:11:07,072 - INFO - open_secure_channel
+2025-09-19 17:11:07,075 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:11:07,075 - INFO - read
+2025-09-19 17:11:07,079 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:11:49,084 - INFO - open_secure_channel
+2025-09-19 17:11:49,087 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:11:49,088 - INFO - read
+2025-09-19 17:11:49,090 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:12:31,099 - INFO - open_secure_channel
+2025-09-19 17:12:31,102 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:12:31,103 - INFO - read
+2025-09-19 17:12:31,106 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:12:36,775 - INFO - [STATS] Active sessions: 2
+2025-09-19 17:12:36,775 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-09-19 17:13:13,112 - INFO - open_secure_channel
+2025-09-19 17:13:13,115 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:13:13,115 - INFO - read
+2025-09-19 17:13:13,120 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:13:55,131 - INFO - open_secure_channel
+2025-09-19 17:13:55,134 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:13:55,135 - INFO - read
+2025-09-19 17:13:55,138 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:14:37,137 - INFO - open_secure_channel
+2025-09-19 17:14:37,141 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:14:37,141 - INFO - read
+2025-09-19 17:14:37,144 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:15:19,156 - INFO - open_secure_channel
+2025-09-19 17:15:19,159 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:15:19,159 - INFO - read
+2025-09-19 17:15:19,164 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:16:01,178 - INFO - open_secure_channel
+2025-09-19 17:16:01,182 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:16:01,182 - INFO - read
+2025-09-19 17:16:01,185 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:16:43,196 - INFO - open_secure_channel
+2025-09-19 17:16:43,200 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:16:43,201 - INFO - read
+2025-09-19 17:16:43,205 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:17:25,215 - INFO - open_secure_channel
+2025-09-19 17:17:25,219 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:17:25,219 - INFO - read
+2025-09-19 17:17:25,223 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:17:36,775 - INFO - [STATS] Active sessions: 2
+2025-09-19 17:17:36,776 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-09-19 17:18:07,234 - INFO - open_secure_channel
+2025-09-19 17:18:07,237 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713012)
+2025-09-19 17:18:07,238 - INFO - read
+2025-09-19 17:18:07,242 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713012)
+2025-09-19 17:18:12,147 - INFO - Removed session 56d78487-56ce-49ba-9394-7d0bff311e18
+2025-09-19 17:18:12,148 - INFO - close_session
+2025-09-19 17:18:12,154 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784713012)
+2025-09-19 17:18:12,155 - INFO - close_secure_channel
+2025-09-19 17:18:12,155 - INFO - Request to close socket received
+2025-09-19 17:18:12,155 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-19 17:18:12,156 - INFO - Socket has closed connection
+2025-09-19 17:18:12,156 - INFO - Cancelling request 67
+2025-09-19 17:18:12,156 - INFO - Thread ended
+2025-09-19 17:18:12,156 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-19 17:18:12,156 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-19 17:19:36,367 - INFO - opening connection
+2025-09-19 17:19:36,371 - INFO - Thread started
+2025-09-19 17:19:36,374 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-19 17:19:36,375 - INFO - open_secure_channel
+2025-09-19 17:19:36,378 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713013)
+2025-09-19 17:19:36,379 - INFO - create_session
+2025-09-19 17:19:36,385 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784713013)
+2025-09-19 17:19:36,388 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-19 17:19:36,388 - INFO - activate_session
+2025-09-19 17:19:36,395 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784713013)
+2025-09-19 17:19:36,396 - INFO - Created new session 93b9ed54-f0e3-4c61-8b2d-9d5a83cf5f92 for client ('localhost', 'interactive')
+2025-09-19 17:20:18,400 - INFO - open_secure_channel
+2025-09-19 17:20:18,403 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784713013)
+2025-09-19 17:20:18,404 - INFO - read
+2025-09-19 17:20:18,408 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784713013)
+2025-09-19 17:20:57,436 - INFO - Removed session 93b9ed54-f0e3-4c61-8b2d-9d5a83cf5f92
+2025-09-19 17:20:57,437 - INFO - close_session
+2025-09-19 17:20:57,442 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784713013)
+2025-09-19 17:20:57,443 - INFO - close_secure_channel
+2025-09-19 17:20:57,443 - INFO - Request to close socket received
+2025-09-19 17:20:57,443 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-19 17:20:57,444 - INFO - Socket has closed connection
+2025-09-19 17:20:57,444 - INFO - Cancelling request 7
+2025-09-19 17:20:57,444 - INFO - Thread ended
+2025-09-19 17:20:57,445 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-19 17:20:57,445 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-20 10:36:48,244 - INFO - opening connection
+2025-09-20 10:36:48,273 - INFO - Thread started
+2025-09-20 10:36:48,276 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-20 10:36:48,276 - INFO - open_secure_channel
+2025-09-20 10:36:48,280 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:36:48,280 - INFO - create_session
+2025-09-20 10:36:48,288 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785013008)
+2025-09-20 10:36:48,292 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-20 10:36:48,292 - INFO - activate_session
+2025-09-20 10:36:48,300 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785013008)
+2025-09-20 10:36:48,301 - INFO - Created new session 26db7b89-4c72-4e18-b166-ca3fe6eab9d5 for client ('localhost', 'interactive')
+2025-09-20 10:37:30,302 - INFO - open_secure_channel
+2025-09-20 10:37:30,307 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:37:30,308 - INFO - read
+2025-09-20 10:37:30,313 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785013008)
+2025-09-20 10:38:12,324 - INFO - open_secure_channel
+2025-09-20 10:38:12,327 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:38:12,328 - INFO - read
+2025-09-20 10:38:12,331 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785013008)
+2025-09-20 10:38:54,345 - INFO - open_secure_channel
+2025-09-20 10:38:54,350 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:38:54,351 - INFO - read
+2025-09-20 10:38:54,355 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785013008)
+2025-09-20 10:39:36,366 - INFO - open_secure_channel
+2025-09-20 10:39:36,370 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:39:36,371 - INFO - read
+2025-09-20 10:39:36,375 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785013008)
+2025-09-20 10:39:48,604 - INFO - [RECEIVED] Data from ('127.0.0.1', 57277): {"command":"A5"}
+2025-09-20 10:39:48,604 - INFO - Created new session 7526f26d-bcdc-4e32-83bb-d10e9fb978db for client ('127.0.0.1', 57277)
+2025-09-20 10:39:48,604 - INFO - read
+2025-09-20 10:39:48,610 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785013008)
+2025-09-20 10:39:48,712 - INFO - read
+2025-09-20 10:39:48,719 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785013008)
+2025-09-20 10:40:18,377 - INFO - open_secure_channel
+2025-09-20 10:40:18,381 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:40:18,382 - INFO - read
+2025-09-20 10:40:18,385 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785013008)
+2025-09-20 10:41:00,393 - INFO - open_secure_channel
+2025-09-20 10:41:00,395 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:41:00,396 - INFO - read
+2025-09-20 10:41:00,400 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785013008)
+2025-09-20 10:41:42,409 - INFO - open_secure_channel
+2025-09-20 10:41:42,412 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:41:42,413 - INFO - read
+2025-09-20 10:41:42,416 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785013008)
+2025-09-20 10:41:43,005 - INFO - [RECEIVED] Data from ('127.0.0.1', 57298): {"command":"A7S"}
+2025-09-20 10:41:43,005 - INFO - Created new session 9f418f67-9bcb-409a-ad4e-da73f51413c3 for client ('127.0.0.1', 57298)
+2025-09-20 10:41:43,005 - INFO - read
+2025-09-20 10:41:43,010 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785013008)
+2025-09-20 10:41:43,111 - INFO - read
+2025-09-20 10:41:43,118 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785013008)
+2025-09-20 10:42:18,307 - INFO - [STATS] Active sessions: 3
+2025-09-20 10:42:18,308 - INFO - [STATS] Total commands: 2, Success rate: 100.0%
+2025-09-20 10:42:24,418 - INFO - open_secure_channel
+2025-09-20 10:42:24,421 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785013008)
+2025-09-20 10:42:24,422 - INFO - read
+2025-09-20 10:42:24,426 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785013008)
+2025-09-20 10:42:38,247 - INFO - Removed session 26db7b89-4c72-4e18-b166-ca3fe6eab9d5
+2025-09-20 10:42:38,248 - INFO - close_session
+2025-09-20 10:42:38,255 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785013008)
+2025-09-20 10:42:38,256 - INFO - close_secure_channel
+2025-09-20 10:42:38,256 - INFO - Request to close socket received
+2025-09-20 10:42:38,256 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-20 10:42:38,257 - INFO - Socket has closed connection
+2025-09-20 10:42:38,257 - INFO - Cancelling request 25
+2025-09-20 10:42:38,257 - INFO - Thread ended
+2025-09-20 10:42:38,258 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-20 10:42:38,258 - INFO - [SUCCESS] Disconnected from PLC
+2025-09-22 10:47:32,224 - INFO - opening connection
+2025-09-22 10:47:32,229 - INFO - Thread started
+2025-09-22 10:47:32,234 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-09-22 10:47:32,234 - INFO - open_secure_channel
+2025-09-22 10:47:32,238 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785063008)
+2025-09-22 10:47:32,238 - INFO - create_session
+2025-09-22 10:47:32,244 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3785063008)
+2025-09-22 10:47:32,248 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-09-22 10:47:32,248 - INFO - activate_session
+2025-09-22 10:47:32,256 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3785063008)
+2025-09-22 10:47:32,257 - INFO - Created new session 10f098e0-f5ae-4d15-a693-1e26300f50dc for client ('localhost', 'interactive')
+2025-09-22 10:48:03,870 - INFO - [RECEIVED] Data from ('127.0.0.1', 59549): {"command":"A5"}
+2025-09-22 10:48:03,870 - INFO - Created new session 78f31501-f6f0-4ab4-9891-e49b346b7673 for client ('127.0.0.1', 59549)
+2025-09-22 10:48:03,870 - INFO - read
+2025-09-22 10:48:03,876 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785063008)
+2025-09-22 10:48:03,977 - INFO - read
+2025-09-22 10:48:03,982 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785063008)
+2025-09-22 10:48:14,260 - INFO - open_secure_channel
+2025-09-22 10:48:14,263 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785063008)
+2025-09-22 10:48:14,263 - INFO - read
+2025-09-22 10:48:14,268 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785063008)
+2025-09-22 10:48:56,278 - INFO - open_secure_channel
+2025-09-22 10:48:56,281 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785063008)
+2025-09-22 10:48:56,282 - INFO - read
+2025-09-22 10:48:56,286 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785063008)
+2025-09-22 10:49:38,295 - INFO - open_secure_channel
+2025-09-22 10:49:38,299 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785063008)
+2025-09-22 10:49:38,300 - INFO - read
+2025-09-22 10:49:38,304 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785063008)
+2025-09-22 10:50:20,318 - INFO - open_secure_channel
+2025-09-22 10:50:20,322 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785063008)
+2025-09-22 10:50:20,323 - INFO - read
+2025-09-22 10:50:20,327 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785063008)
+2025-09-22 10:50:21,185 - INFO - [RECEIVED] Data from ('127.0.0.1', 59575): {"command":"A7S"}
+2025-09-22 10:50:21,185 - INFO - Created new session 44d7d66d-c2be-415c-b6e7-f47dcc007f86 for client ('127.0.0.1', 59575)
+2025-09-22 10:50:21,185 - INFO - read
+2025-09-22 10:50:21,190 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785063008)
+2025-09-22 10:50:21,291 - INFO - read
+2025-09-22 10:50:21,298 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3785063008)
+2025-09-22 10:51:02,329 - INFO - open_secure_channel
+2025-09-22 10:51:02,333 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785063008)
+2025-09-22 10:51:02,334 - INFO - read
+2025-09-22 10:51:02,337 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785063008)
+2025-09-22 10:51:44,341 - INFO - open_secure_channel
+2025-09-22 10:51:44,345 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3785063008)
+2025-09-22 10:51:44,346 - INFO - read
+2025-09-22 10:51:44,349 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3785063008)
+2025-09-22 10:52:06,818 - INFO - Removed session 10f098e0-f5ae-4d15-a693-1e26300f50dc
+2025-09-22 10:52:06,819 - INFO - close_session
+2025-09-22 10:52:06,826 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3785063008)
+2025-09-22 10:52:06,826 - INFO - close_secure_channel
+2025-09-22 10:52:06,827 - INFO - Request to close socket received
+2025-09-22 10:52:06,827 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-09-22 10:52:06,827 - INFO - Socket has closed connection
+2025-09-22 10:52:06,828 - INFO - Cancelling request 21
+2025-09-22 10:52:06,828 - INFO - Thread ended
+2025-09-22 10:52:06,828 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-09-22 10:52:06,829 - INFO - [SUCCESS] Disconnected from PLC
+2025-10-03 12:16:59,260 - INFO - opening connection
+2025-10-03 12:16:59,265 - INFO - Thread started
+2025-10-03 12:16:59,269 - INFO - received header: Header(type:b'ACK', chunk_type:b'F', body_size:20, channel:0)
+2025-10-03 12:16:59,269 - INFO - open_secure_channel
+2025-10-03 12:16:59,273 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:16:59,273 - INFO - create_session
+2025-10-03 12:16:59,281 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:13725, channel:3784613008)
+2025-10-03 12:16:59,285 - WARNING - Requested session timeout to be 3600000ms, got 60000ms instead
+2025-10-03 12:16:59,285 - INFO - activate_session
+2025-10-03 12:16:59,293 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:84, channel:3784613008)
+2025-10-03 12:16:59,294 - INFO - Created new session 2bf27bb2-209a-42b9-96b4-71601c2a602b for client ('localhost', 'interactive')
+2025-10-03 12:17:35,536 - INFO - [RECEIVED] Data from ('127.0.0.1', 51342): {"command":"A7"}
+2025-10-03 12:17:35,536 - INFO - Created new session ff454653-3a24-4cd8-b522-1350c0a92a51 for client ('127.0.0.1', 51342)
+2025-10-03 12:17:35,537 - INFO - read
+2025-10-03 12:17:35,543 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784613008)
+2025-10-03 12:17:35,644 - INFO - read
+2025-10-03 12:17:35,651 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:52, channel:3784613008)
+2025-10-03 12:17:41,288 - INFO - open_secure_channel
+2025-10-03 12:17:41,291 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:17:41,292 - INFO - read
+2025-10-03 12:17:41,296 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:18:23,310 - INFO - open_secure_channel
+2025-10-03 12:18:23,314 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:18:23,315 - INFO - read
+2025-10-03 12:18:23,319 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:19:05,336 - INFO - open_secure_channel
+2025-10-03 12:19:05,339 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:19:05,340 - INFO - read
+2025-10-03 12:19:05,344 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:19:47,355 - INFO - open_secure_channel
+2025-10-03 12:19:47,360 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:19:47,361 - INFO - read
+2025-10-03 12:19:47,366 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:20:29,373 - INFO - open_secure_channel
+2025-10-03 12:20:29,378 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:20:29,379 - INFO - read
+2025-10-03 12:20:29,384 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:21:11,399 - INFO - open_secure_channel
+2025-10-03 12:21:11,403 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:21:11,404 - INFO - read
+2025-10-03 12:21:11,407 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:21:53,411 - INFO - open_secure_channel
+2025-10-03 12:21:53,416 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:21:53,417 - INFO - read
+2025-10-03 12:21:53,422 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:22:29,298 - INFO - [STATS] Active sessions: 2
+2025-10-03 12:22:29,298 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-10-03 12:22:35,429 - INFO - open_secure_channel
+2025-10-03 12:22:35,434 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:22:35,435 - INFO - read
+2025-10-03 12:22:35,439 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:23:17,440 - INFO - open_secure_channel
+2025-10-03 12:23:17,444 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:23:17,445 - INFO - read
+2025-10-03 12:23:17,449 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:23:59,450 - INFO - open_secure_channel
+2025-10-03 12:23:59,453 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:23:59,454 - INFO - read
+2025-10-03 12:23:59,458 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:24:41,461 - INFO - open_secure_channel
+2025-10-03 12:24:41,464 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:24:41,465 - INFO - read
+2025-10-03 12:24:41,470 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:25:23,471 - INFO - open_secure_channel
+2025-10-03 12:25:23,475 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:25:23,476 - INFO - read
+2025-10-03 12:25:23,479 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:26:05,482 - INFO - open_secure_channel
+2025-10-03 12:26:05,485 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:26:05,486 - INFO - read
+2025-10-03 12:26:05,491 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:26:47,506 - INFO - open_secure_channel
+2025-10-03 12:26:47,511 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:26:47,512 - INFO - read
+2025-10-03 12:26:47,516 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:27:29,299 - INFO - [STATS] Active sessions: 2
+2025-10-03 12:27:29,300 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-10-03 12:27:29,520 - INFO - open_secure_channel
+2025-10-03 12:27:29,525 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:27:29,525 - INFO - read
+2025-10-03 12:27:29,531 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:28:11,534 - INFO - open_secure_channel
+2025-10-03 12:28:11,537 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:28:11,538 - INFO - read
+2025-10-03 12:28:11,542 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:28:53,551 - INFO - open_secure_channel
+2025-10-03 12:28:53,555 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:28:53,555 - INFO - read
+2025-10-03 12:28:53,560 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:29:35,571 - INFO - open_secure_channel
+2025-10-03 12:29:35,575 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:29:35,575 - INFO - read
+2025-10-03 12:29:35,579 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:30:17,580 - INFO - open_secure_channel
+2025-10-03 12:30:17,584 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:30:17,585 - INFO - read
+2025-10-03 12:30:17,590 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:30:59,594 - INFO - open_secure_channel
+2025-10-03 12:30:59,598 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:30:59,599 - INFO - read
+2025-10-03 12:30:59,603 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:31:41,604 - INFO - open_secure_channel
+2025-10-03 12:31:41,609 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:31:41,609 - INFO - read
+2025-10-03 12:31:41,615 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:32:23,621 - INFO - open_secure_channel
+2025-10-03 12:32:23,625 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:32:23,626 - INFO - read
+2025-10-03 12:32:23,631 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:32:29,297 - INFO - [STATS] Active sessions: 2
+2025-10-03 12:32:29,297 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-10-03 12:33:05,622 - INFO - open_secure_channel
+2025-10-03 12:33:05,625 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:33:05,626 - INFO - read
+2025-10-03 12:33:05,630 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:33:47,626 - INFO - open_secure_channel
+2025-10-03 12:33:47,631 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:33:47,632 - INFO - read
+2025-10-03 12:33:47,636 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:34:29,635 - INFO - open_secure_channel
+2025-10-03 12:34:29,639 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:34:29,639 - INFO - read
+2025-10-03 12:34:29,646 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:35:11,651 - INFO - open_secure_channel
+2025-10-03 12:35:11,656 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:35:11,657 - INFO - read
+2025-10-03 12:35:11,661 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:35:53,661 - INFO - open_secure_channel
+2025-10-03 12:35:53,663 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:35:53,664 - INFO - read
+2025-10-03 12:35:53,668 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:36:35,663 - INFO - open_secure_channel
+2025-10-03 12:36:35,667 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:36:35,668 - INFO - read
+2025-10-03 12:36:35,672 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:37:17,678 - INFO - open_secure_channel
+2025-10-03 12:37:17,682 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:37:17,683 - INFO - read
+2025-10-03 12:37:17,686 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:37:29,230 - INFO - [STATS] Active sessions: 2
+2025-10-03 12:37:29,230 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-10-03 12:37:59,701 - INFO - open_secure_channel
+2025-10-03 12:37:59,704 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:37:59,705 - INFO - read
+2025-10-03 12:37:59,709 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:38:41,710 - INFO - open_secure_channel
+2025-10-03 12:38:41,713 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:38:41,713 - INFO - read
+2025-10-03 12:38:41,717 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:39:23,732 - INFO - open_secure_channel
+2025-10-03 12:39:23,736 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:39:23,736 - INFO - read
+2025-10-03 12:39:23,740 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:40:05,748 - INFO - open_secure_channel
+2025-10-03 12:40:05,752 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:40:05,753 - INFO - read
+2025-10-03 12:40:05,757 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:40:47,760 - INFO - open_secure_channel
+2025-10-03 12:40:47,763 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:40:47,764 - INFO - read
+2025-10-03 12:40:47,767 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:41:29,771 - INFO - open_secure_channel
+2025-10-03 12:41:29,776 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:41:29,777 - INFO - read
+2025-10-03 12:41:29,780 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:42:11,792 - INFO - open_secure_channel
+2025-10-03 12:42:11,796 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:42:11,797 - INFO - read
+2025-10-03 12:42:11,801 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:42:29,231 - INFO - [STATS] Active sessions: 2
+2025-10-03 12:42:29,231 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-10-03 12:42:53,809 - INFO - open_secure_channel
+2025-10-03 12:42:53,813 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:42:53,813 - INFO - read
+2025-10-03 12:42:53,817 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:43:35,829 - INFO - open_secure_channel
+2025-10-03 12:43:35,834 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:43:35,835 - INFO - read
+2025-10-03 12:43:35,839 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:44:17,841 - INFO - open_secure_channel
+2025-10-03 12:44:17,844 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:44:17,845 - INFO - read
+2025-10-03 12:44:17,848 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:44:59,855 - INFO - open_secure_channel
+2025-10-03 12:44:59,859 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:44:59,859 - INFO - read
+2025-10-03 12:44:59,863 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:45:41,865 - INFO - open_secure_channel
+2025-10-03 12:45:41,869 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:45:41,870 - INFO - read
+2025-10-03 12:45:41,874 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:46:23,879 - INFO - open_secure_channel
+2025-10-03 12:46:23,884 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:46:23,885 - INFO - read
+2025-10-03 12:46:23,889 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:47:05,893 - INFO - open_secure_channel
+2025-10-03 12:47:05,897 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:47:05,897 - INFO - read
+2025-10-03 12:47:05,901 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:47:29,232 - INFO - [STATS] Active sessions: 2
+2025-10-03 12:47:29,232 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-10-03 12:47:47,911 - INFO - open_secure_channel
+2025-10-03 12:47:47,915 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:47:47,916 - INFO - read
+2025-10-03 12:47:47,920 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:48:29,933 - INFO - open_secure_channel
+2025-10-03 12:48:29,936 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:48:29,937 - INFO - read
+2025-10-03 12:48:29,941 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:49:11,956 - INFO - open_secure_channel
+2025-10-03 12:49:11,961 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:49:11,961 - INFO - read
+2025-10-03 12:49:11,965 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:49:53,977 - INFO - open_secure_channel
+2025-10-03 12:49:53,981 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:49:53,982 - INFO - read
+2025-10-03 12:49:53,986 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:50:35,996 - INFO - open_secure_channel
+2025-10-03 12:50:36,000 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:50:36,000 - INFO - read
+2025-10-03 12:50:36,004 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:51:18,019 - INFO - open_secure_channel
+2025-10-03 12:51:18,023 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:51:18,023 - INFO - read
+2025-10-03 12:51:18,027 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:52:00,041 - INFO - open_secure_channel
+2025-10-03 12:52:00,045 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:52:00,046 - INFO - read
+2025-10-03 12:52:00,050 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:52:29,232 - INFO - [STATS] Active sessions: 2
+2025-10-03 12:52:29,233 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-10-03 12:52:42,054 - INFO - open_secure_channel
+2025-10-03 12:52:42,058 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:52:42,058 - INFO - read
+2025-10-03 12:52:42,062 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:53:24,065 - INFO - open_secure_channel
+2025-10-03 12:53:24,069 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:53:24,070 - INFO - read
+2025-10-03 12:53:24,075 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:54:06,077 - INFO - open_secure_channel
+2025-10-03 12:54:06,081 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:54:06,082 - INFO - read
+2025-10-03 12:54:06,086 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:54:48,098 - INFO - open_secure_channel
+2025-10-03 12:54:48,102 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:54:48,102 - INFO - read
+2025-10-03 12:54:48,106 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:55:30,114 - INFO - open_secure_channel
+2025-10-03 12:55:30,119 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:55:30,119 - INFO - read
+2025-10-03 12:55:30,123 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:56:12,128 - INFO - open_secure_channel
+2025-10-03 12:56:12,131 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:56:12,133 - INFO - read
+2025-10-03 12:56:12,137 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:56:54,143 - INFO - open_secure_channel
+2025-10-03 12:56:54,148 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:56:54,148 - INFO - read
+2025-10-03 12:56:54,152 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:57:29,234 - INFO - [STATS] Active sessions: 2
+2025-10-03 12:57:29,235 - INFO - [STATS] Total commands: 1, Success rate: 100.0%
+2025-10-03 12:57:36,162 - INFO - open_secure_channel
+2025-10-03 12:57:36,166 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:57:36,167 - INFO - read
+2025-10-03 12:57:36,171 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:58:18,176 - INFO - open_secure_channel
+2025-10-03 12:58:18,181 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:58:18,182 - INFO - read
+2025-10-03 12:58:18,186 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:59:00,201 - INFO - open_secure_channel
+2025-10-03 12:59:00,206 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:59:00,207 - INFO - read
+2025-10-03 12:59:00,210 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 12:59:42,216 - INFO - open_secure_channel
+2025-10-03 12:59:42,221 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 12:59:42,221 - INFO - read
+2025-10-03 12:59:42,226 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 13:00:24,235 - INFO - open_secure_channel
+2025-10-03 13:00:24,239 - INFO - received header: Header(type:b'OPN', chunk_type:b'F', body_size:124, channel:3784613008)
+2025-10-03 13:00:24,240 - INFO - read
+2025-10-03 13:00:24,244 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:62, channel:3784613008)
+2025-10-03 13:00:53,188 - INFO - Removed session 2bf27bb2-209a-42b9-96b4-71601c2a602b
+2025-10-03 13:00:53,189 - INFO - close_session
+2025-10-03 13:00:53,195 - INFO - received header: Header(type:b'MSG', chunk_type:b'F', body_size:40, channel:3784613008)
+2025-10-03 13:00:53,196 - INFO - close_secure_channel
+2025-10-03 13:00:53,197 - INFO - Request to close socket received
+2025-10-03 13:00:53,197 - INFO - Socket closed, waiting for receiver thread to terminate...
+2025-10-03 13:00:53,197 - INFO - Socket has closed connection
+2025-10-03 13:00:53,198 - INFO - Cancelling request 131
+2025-10-03 13:00:53,198 - INFO - Thread ended
+2025-10-03 13:00:53,198 - INFO - Done closing socket: Receiving thread terminated, socket disconnected
+2025-10-03 13:00:53,198 - INFO - [SUCCESS] Disconnected from PLC
